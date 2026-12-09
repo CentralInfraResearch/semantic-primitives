@@ -1,0 +1,14 @@
+{
+  "id": "CIR-02",
+  "title": "Compositional Semantic Primitives",
+  "schema_version": "0.1.0",
+  "stage": "proposal",
+  "source_organization": "CentralInfraCore",
+  "prior_art_search_seeds": [
+    "YANG 1.1",
+    "NACM",
+    "CUE",
+    "Kubernetes server-side apply"
+  ],
+  "methodology": "Compare expressiveness, mapping loss and counterexamples across providers; distinguish unsupported from unimplemented."
+}

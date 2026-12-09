@@ -1,0 +1,8 @@
+{
+  "id": "CIR-02-C001",
+  "statement": "Can a fixed compositional primitive model represent heterogeneous managed objects without changing the core model?",
+  "status": "proposed",
+  "evidence_refs": [],
+  "review_refs": [],
+  "falsification_criteria": "Compare expressiveness, mapping loss and counterexamples across providers; distinguish unsupported from unimplemented."
+}
