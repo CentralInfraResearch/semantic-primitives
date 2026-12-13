@@ -37,7 +37,7 @@ These rows do not assert that unlike systems have equivalent semantics. They ide
 
 ## Denominator and next evidence gates
 
-- No source×layer frame is declared complete. Terraform remains uninspected, and the listed candidates are not an exhaustive source inventory.
+- No source×layer frame is declared complete. Terraform Plugin Framework has one inspected, pinned source slice (SFD-07), not an exhaustive inventory; the listed candidates are not complete source-family coverage.
 - No sample size, candidate selection, criticality label, or corpus denominator is frozen.
 - A second independent inventory, disagreement log, source text retention/digests, and source-grounded inclusion/exclusion decisions are still required.
 - Before mapping, the team must adjudicate each candidate’s exact source location, context, paired states, and expected consequence. Only then can it enter a denominator.
