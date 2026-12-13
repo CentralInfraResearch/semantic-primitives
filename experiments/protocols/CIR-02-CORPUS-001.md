@@ -1,6 +1,3 @@
-Failed to create stream fd: Operation not permitted
-Failed to create stream fd: Operation not permitted
-Failed to create stream fd: Operation not permitted
 # CIR-02-CORPUS-001 — Előzetes korpusz- és szemantikaitétel-protokoll
 
 **Verzió:** 0.1-draft  
