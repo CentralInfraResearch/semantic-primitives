@@ -1,11 +1,12 @@
 # CIR-02 — Compositional Semantic Primitives
 
-**Working manuscript v0.4 · 2026-12-13**  
+**Working manuscript v0.6 · 2026-12-13**
+
 **Claim:** CIR-02-C001, proposed. **Empirical results:** not yet available. **Not peer reviewed.**
 
 ## Abstract
 
-This proposal asks whether a fixed compositional primitive model can represent heterogeneous managed objects without changing the core model. It frames representation coverage, mapping loss, unsupported cases, and counterexamples as measurable outcomes. The present repository state defines the question and comparison intent but does not yet supply a frozen corpus, mapping protocol, or empirical result set. Accordingly, this manuscript reports a research design and open decisions, not a demonstration of expressiveness.
+This proposal asks whether a fixed compositional primitive model can represent heterogeneous managed objects without changing the core model. It frames representation coverage, mapping loss, unsupported cases, and counterexamples as measurable outcomes. The repository now contains a review-draft corpus protocol and an exploratory, mapping-independent source audit. Neither the source frame nor the semantic denominator is frozen, and no CIC mapping or corpus measurement has been performed. Accordingly, this manuscript reports a research design and source-audit candidates, not a demonstration of expressiveness.
 
 ## Research question
 
@@ -15,7 +16,7 @@ The falsifiable scope is whether diverse objects can be mapped to a fixed primit
 
 ## Proposed method
 
-The current research record proposes comparing expressiveness, mapping loss, and counterexamples across providers. Candidate source domains and standards are listed only as prior-art search seeds (YANG 1.1, NACM, CUE, and Kubernetes server-side apply); this is not a verified bibliography or a selected benchmark corpus.
+The current research record proposes comparing expressiveness, mapping loss, and counterexamples across providers. Candidate source domains and standards are listed as prior-art search seeds (YANG 1.1, NACM, CUE, Kubernetes, and Terraform Plugin Framework); this is not a verified bibliography or a selected benchmark corpus. A separate review-draft protocol defines a pre-mapping source inventory, candidate-frame procedure, outcome codes, and freeze gate. Its existence does not mean those gates have passed.
 
 Before measurement, a protocol should specify:
 - inclusion criteria and a version-pinned corpus of source objects;
@@ -27,11 +28,13 @@ Before measurement, a protocol should specify:
 
 ## Evidence available
 
-The repository records CIR-02-C001 as proposed with empty evidence and review references. The repository's validation gate checks local record structure and integrity; it is not evidence that the research claim is true. No empirical comparison or independent review is reported in this draft.
+The repository records CIR-02-C001 as proposed with empty evidence and review references. The repository's validation gate checks local record structure and integrity; it is not evidence that the research claim is true. The source-audit records identify seven initial and five additional source-grounded candidate contrasts across selected YANG, CUE, Kubernetes, and Terraform source slices. A post-hoc overlap check flags a possible nesting between the YANG default-use candidate and its false-condition subcase. These counts describe candidate rows, not distinct adjudicated denominator items. The second pass is single-coder and non-blind: the first inventory had already been read. It is not independent replication or inter-coder agreement.
+
+The provisional denominator rule is to count adjudicated, source-grounded **distinct semantic contrasts** attached to eligible objects in a fully enumerated and frozen source frame. Source files, candidate rows, paired examples, and successful mappings are not denominator units by themselves. Overlapping or nested contrasts require an explicit hierarchy decision before freeze. No numeric denominator is currently justified.
 
 ## Limitations and next work
 
-The research question is broad until the corpus, unit of analysis, and loss metric are preregistered. The listed standards are search seeds, not proof of novelty or prior-art coverage. The next step is a protocol and corpus proposal, followed by critical review before mapping results are inspected.
+The source frame is limited to cited sections and files, not exhaustive coverage of the named systems. The current candidate list cannot support a numeric denominator, sample-size claim, coverage rate, or prevalence estimate. The next gate is a genuinely independent source inventory, source-frame boundary review, and adjudication of distinct semantic contrasts before the candidate roster, sampling rule, denominator, or corpus is frozen. Only after that freeze may CIC mapping begin. The listed standards and systems remain search seeds, not proof of novelty or prior-art coverage.
 
 
 ## Source-survey addendum (v0.2 · 2026-12-13)
