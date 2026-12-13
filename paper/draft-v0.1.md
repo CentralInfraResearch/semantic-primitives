@@ -2,7 +2,7 @@
 
 **Working manuscript v0.6 · 2026-12-13**
 
-**Claim:** CIR-02-C001, proposed. **Empirical results:** not yet available. **Not peer reviewed.**
+**Claim:** CIR-02-C001, proposed. **Mapping/corpus results:** not available; one exploratory single-coder source audit is recorded below. **Not peer reviewed.**
 
 ## Abstract
 
@@ -122,3 +122,7 @@ A second source-led pass inspected selected, pinned source slices from four fami
 The pass also checked the original seven candidate rows against their pinned sources. The distinctions were source-supported, with an important granularity issue: the YANG “default in use” candidate and its false-condition subcase may be nested rather than two independent denominator items. The second pass is independent of CIC mapping because no CIC mapping, compiler output, or support status informed candidate identification. It is not a blind or independently coded inventory: the first seven-row list had already been read, and only one coder performed this pass. It therefore cannot be treated as independent replication or inter-coder agreement.
 
 These are source-derived candidate findings, not measurements of CIC coverage or information loss. The four-family source frame remains bounded to selected source slices, not exhaustive. No denominator, sample size, candidate eligibility, criticality, or corpus freeze is established; no CIC mapping was started. A genuinely independent coder and source-frame completeness review remain prerequisites before a freeze. CIR-02-C001 remains proposed, and no loss rate or expressiveness conclusion is reported.
+
+## v0.6 revision note
+
+Clarifies the distinction between the exploratory source-audit candidates and the not-yet-started CIC mapping/corpus evaluation. The source frame and denominator remain unfrozen; no claim promotion occurred.
