@@ -33,7 +33,7 @@ Sémaelfogadás, compiler-siker vagy conformance PASS önmagában nem bizonyít 
 
 A leltározás nem használhat CIC-primitív neveket, mapping példákat, compiler-kimenetet vagy a toolchain jelenlegi támogatását. Egy kódolásba csak olyan különbség vehető fel, amelyhez a forrásból két eset és megkülönböztethető következmény vezethető le. A mapping nehézsége vagy támogatatlansága nem kizárási ok.
 
-Legyen `O` a befagyasztott korpuszegységek, `D(o)` az `o` egység előzetesen rögzített különbségei, `D = ⋃D(o)`, `N = |D|`. Minden `d ∈ D` pontosan egy elsődleges eredménykódot kap. Az elsődleges arány különbségszintű mikroátlag; objektumonkénti és rétegenkénti eredményeket is közölni kell, a különbségeket nem szabad független objektumként kezelni.
+Legyen `O` a befagyasztott korpuszegységek, `D(o)` az `o` egység előzetesen rögzített különbségei, `D = ⋃D(o)`, `N = |D|`. Minden `d ∈ D` mindhárom, egymástól elkülönített dimenzióban kap státuszt; egyetlen elsődleges címkébe kényszeríteni tilos. A dimenziók saját, lent meghatározott nevezővel rendelkeznek. Objektumonkénti és rétegenkénti eredményeket is közölni kell; az egy objektumhoz tartozó különbségeket nem szabad független objektumként kezelni.
 
 ## 3. Forráskeret és mintavétel
 
@@ -75,22 +75,38 @@ Két leltározó egymástól függetlenül, CIC mapping nélkül rögzíti a jel
 
 A nevezőzárás csomagja: teljes jelöltkeret, kizárási napló, kiválasztott egységek, két nyers leltár, adjudikációk, végleges `D` lista, kritikalitás szabálya, mindezek commitja és digestje.
 
-## 6. Mapping és eredménykódok
+## 6. Mapping és eredménydimenziók
 
 A nevező befagyasztása után két leképező dolgozik az azonos forrásegységeken és modellverzión. Rekordonként rögzítik a forrás→modell mappinget, transzformációt, megőrzési indokot/ellenpéldát, toolchain-revíziót és futási kimenetet. A leképezők nem módosíthatják a korpuszt vagy a nevezőt.
 
-Minden különbség pontosan egy elsődleges kódot kap:
+Minden `d ∈ D` rekordhoz három külön státuszt kell megadni:
 
-- `PRESERVED` — a különbség és következménye megmarad;
-- `EQUIVALENT_TRANSFORM` — más reprezentációban, dokumentált ekvivalens transzformációval marad meg;
-- `LOSS` — a különbség/következmény elveszik vagy megváltozik;
-- `UNSUPPORTED_MODEL` — a rögzített modell nem tudja kifejezni;
-- `UNIMPLEMENTED_TOOLCHAIN` — a modell kifejezheti, de a pinned compiler/validator/runtime nem kezeli;
-- `AMBIGUOUS` — több mapping marad és a szabály nem dönt;
-- `UNVERIFIABLE` — forrás, következmény vagy ekvivalencia bizonyításához nincs elegendő evidencia.
+1. **Modellszintű reprezentálhatóság**
+   - `REPRESENTABLE`: a rögzített modell kifejezi a különbséget és annak feltételeit.
+   - `NOT_REPRESENTABLE`: a modell nem tudja kifejezni.
+   - `UNVERIFIABLE`: a forrás vagy a modell nem ad elég evidenciát az eldöntéshez.
 
-`N=|D|` mellett közlendő: megőrzés = (`PRESERVED`+`EQUIVALENT_TRANSFORM`)/N; ismert veszteség = `LOSS`/N; model támogatatlanság = `UNSUPPORTED_MODEL`/N; toolchain hiány = `UNIMPLEMENTED_TOOLCHAIN`/N; nem eldöntött = (`AMBIGUOUS`+`UNVERIFIABLE`)/N. Minden számláló és nevező szerepeljen, összesen, forráscsalád, réteg és objektum szerint. Objektumszintű megfelelőség: minden előre kritikus különbsége megőrzött objektumok / összes kiválasztott alkalmas objektum; a kritikalitást még mapping előtt kell rögzíteni.
+2. **Implementációs megvalósítottság**
+   - `IMPLEMENTED`: a pinned toolchain a reprezentált különbséget kezeli.
+   - `NOT_IMPLEMENTED`: a modell kifejezheti, de a pinned compiler/validator/runtime nem kezeli.
+   - `NOT_ASSESSED`: nincs végrehajtási evidencia, vagy a modellstátusz `NOT_REPRESENTABLE`/`UNVERIFIABLE`. Ezt nem szabad sem PASS-nak, sem implementációs hibának átminősíteni.
 
+3. **Szemantikai megőrzés a mappingben**
+   - `PRESERVED`: a forrás által leírt különbség és következmény megmarad.
+   - `LOSS`: a különbség vagy következménye elveszik/megváltozik.
+   - `UNVERIFIABLE`: nincs elegendő evidencia az ekvivalencia eldöntéséhez.
+   - `NOT_ASSESSABLE`: nincs értékelhető mapping. Ez külön számlálandó, nem veszteségként és nem megőrzésként.
+
+A dokumentált ekvivalens transzformáció a `PRESERVED` bizonyítékának típusa, nem külön, egymást kizáró kimeneti dimenzió. Egy különbség lehet `REPRESENTABLE`, miközben `NOT_IMPLEMENTED`; ez nem csökkentheti a modell reprezentálhatósági eredményét. A `PRESERVED` modellreprezentáció pedig önmagában nem állítja, hogy a futó toolchain megvalósítja.
+
+### Előre rögzített nevezők és aggregáció
+
+- Reprezentálhatóság: `REPRESENTABLE / N`; külön közlendő a `NOT_REPRESENTABLE` és `UNVERIFIABLE` száma is.
+- Implementációs arány: `IMPLEMENTED / N_rep`, ahol `N_rep` a `REPRESENTABLE` rekordok száma. A `NOT_ASSESSED` és a teljes `N` is szerepeljen, hogy a feltételes nevező ne rejtsen el hiányzó vizsgálatot.
+- Szemantikai megőrzés: `PRESERVED / N_map`, ahol `N_map` az értékelhető mappinggel rendelkező rekordok száma. A `LOSS`, `UNVERIFIABLE` és `NOT_ASSESSABLE` külön jelenjen meg; utóbbi nem kerül a nevezőbe.
+- End-to-end operatív lefedettség: azok a rekordok / `N`, amelyeknél egyszerre `REPRESENTABLE`, `IMPLEMENTED` és `PRESERVED`. Ez a mutató nem helyettesíti a három dimenzió külön közlését.
+
+Minden számláló és nevező szerepeljen összesen, forráscsalád, réteg és objektum szerint. Objektumszintű megfelelőség: minden előre kritikus különbségnél a három dimenzióban teljesítő objektumok / összes befagyasztott alkalmas objektum. A kritikalitást a mapping előtt kell rögzíteni. Nulla nevező esetén `N/A` szerepeljen, soha ne nulla arány.
 ## 7. Kontrollok
 
 Két kontrollcsalád kell, külön a korpusz nevezőjétől:
