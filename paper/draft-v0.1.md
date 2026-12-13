@@ -1,6 +1,6 @@
 # CIR-02 — Compositional Semantic Primitives
 
-**Working manuscript v0.1 · 2026-12-13**  
+**Working manuscript v0.4 · 2026-12-13**  
 **Claim:** CIR-02-C001, proposed. **Empirical results:** not yet available. **Not peer reviewed.**
 
 ## Abstract
@@ -76,3 +76,37 @@ Only the first level is directly supported by the current validation gate. The s
 ### Limits and falsification targets
 
 A mapping that requires a new atom or silently drops a target distinction is a counterexample to the fixed-vocabulary claim under the predeclared mapping rules. A mapping that validates but changes behavior is a semantic-loss counterexample. Conversely, successful mappings of a small hand-selected corpus establish only those examples. Future evaluation must report unsupported cases and mapping decisions, retain raw source objects and schema revisions, and distinguish compiler acceptance from semantic equivalence. No corpus experiment or claim promotion is reported here; CIR-02-C001 remains proposed.
+
+
+## v0.4 — Mechanism-level evidence and comparative frame
+
+### A concrete compositional reading
+
+At the pinned CIC Primitives revision, the source model names eight atoms—Shape, Role, Behavior, Contract, Address, Identity, Event, and Access—and five aggregate primitives. The point of the proposed composition is that a domain object is described by reusing declared semantic roles and constrained aggregate slots, rather than introducing a new top-level vocabulary for every provider. The release/index/compiler path validates declarations and packages them into a versioned bundle; the release verifier checks byte integrity and trust-chain inputs. These are inspectable implementation mechanisms, not a result about external-domain coverage.
+
+Consider a Kubernetes workload as a mapping exercise. The target has a structural shape, identities and addresses, desired configuration, observed state, operations, and access constraints. A mapping protocol would have to say which source fields map to which primitive slots, how list identity and defaulting are handled, and what happens to controller-specific semantics that do not fit. “The YAML validates” would establish only syntactic/schema acceptance. It would not establish that the mapping preserves rollout, scheduling, ownership, or authorization behavior. This is a worked analytic example; no Kubernetes corpus item has been adjudicated in the current evidence.
+
+A useful evaluation record for each source object should retain the exact source document and version, target schema bundle digest, primitive mapping, reviewer/adjudication record, and a per-distinction outcome: preserved, transformed with a stated rule, ambiguous, unsupported, or lost. The denominator must be source distinctions identified before mapping, not only the fields that the mapper successfully represented.
+
+### Existing evidence and its limits
+
+| Existing artifact | Directly observable property | Open empirical question |
+| --- | --- | --- |
+| Atomic and aggregate schema declarations | Vocabulary and slot constraints at the pinned revision | Whether independent mappers can use the vocabulary consistently |
+| Compiler and release verification path | Accepted/rejected declarations and packaged release integrity | Whether the model covers representative external objects |
+| Kubernetes Pod fixture | One concrete example is expressible in the repository | Whether the example is representative or semantically complete |
+| Registry bundle documentation | Release composition and stated placeholder/resolution limits | Whether those limits materially affect domain mapping |
+
+No corpus-wide coverage rate, semantic-loss rate, or inter-mapper agreement has been measured. The model's existence and passing local validation do not establish compositional adequacy.
+
+### Distinguishing neighboring systems
+
+YANG 1.1 is a mature data-modeling language for configuration, state, RPCs, and notifications, with explicit schema constructs and protocol mappings ([RFC 7950](https://datatracker.ietf.org/doc/html/rfc7950)). CUE treats values as constraints in a lattice and combines them through unification; this makes constraint composition and validation central to its semantics ([CUE language specification](https://cuelang.org/docs/reference/spec/)). Kubernetes Server-Side Apply is an API update mechanism that tracks field managers and detects ownership conflicts; it answers an operational collaboration question, not a general cross-domain primitive-coverage question ([Kubernetes documentation](https://kubernetes.io/docs/reference/using-api/server-side-apply/)).
+
+These systems overlap in schema, validation, and declarative configuration, but they are not interchangeable baselines. A fair comparison must freeze a target corpus and compare explicit capabilities: source-schema expressiveness, cross-domain reuse, preservation of operational distinctions, extension behavior, and executable validation. The current source survey does not show that CIC is more expressive or novel than these systems.
+
+### Falsifiable outcomes
+
+A target distinction that cannot be represented under the frozen mapping rules is a coverage failure for that object. A representation that validates but yields a different declared behavior is semantic loss. A mapping that requires a new core primitive is evidence against the “fixed vocabulary” claim for that corpus and rule set. Successful mappings of a small hand-selected set establish only those examples. CIR-02-C001 remains proposed; no corpus result or claim promotion is introduced.
+
+**References:** [CIC Primitives pinned source](https://github.com/CentralInfraCore/cic-primitives/tree/411ce8070445b8ed16c7e62dfd216d5e2ebf13ad); [pinned registry bundle](https://github.com/CentralInfraCore/cic-schema-registry/tree/bc8759637ca89f15dd69f60ce1a236ea6ea9bfe2/general/primitives/cic-primitives); [RFC 7950](https://datatracker.ietf.org/doc/html/rfc7950); [CUE specification](https://cuelang.org/docs/reference/spec/); [Server-Side Apply](https://kubernetes.io/docs/reference/using-api/server-side-apply/).
