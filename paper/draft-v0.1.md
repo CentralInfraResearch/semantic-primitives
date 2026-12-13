@@ -47,3 +47,32 @@ The local CIC object-model checkout is explicitly marked as a rejected direction
 The comparison should distinguish CIC's claimed compositional vocabulary from established schema and configuration systems. [YANG 1.1 (RFC 7950)](https://datatracker.ietf.org/doc/html/rfc7950) defines configuration, state, RPC, and notification data modeling. [CUE's constraint-based configuration model](https://cuelang.org/docs/introduction/) is a relevant alternative for composing and validating constraints. [Kubernetes Server-Side Apply](https://kubernetes.io/docs/reference/using-api/server-side-apply/) tracks field managers and ownership during declarative updates. These are standards/platform contracts, not interchangeable research benchmarks; their constructs need an explicit, version-pinned mapping protocol before comparison.
 
 This is an initial source map only. Corpus selection, semantic-loss criteria, counterexamples, and systematic prior-art coverage remain open. No expressiveness or novelty conclusion is drawn from the existence of the CIC schemas.
+
+
+## v0.3 — Implementation-level mechanism analysis
+
+### Model and validation path
+
+At pinned CIC Primitives revision `411ce8070445b8ed16c7e62dfd216d5e2ebf13ad`, the repository defines eight atomic primitives—Shape, Role, Behavior, Contract, Address, Identity, Event, and Access—and five aggregate primitives, including ManagedEntity, ConfigSurface, StateSurface, OperationSurface, and PolicySurface. Aggregate slots carry constraints such as sealed, required, and defaulted; domain examples are compositions of these declarations rather than the source vocabulary. The repository's [pinned README and status inventory](https://github.com/CentralInfraCore/cic-primitives/blob/411ce8070445b8ed16c7e62dfd216d5e2ebf13ad/README.md) identify the schema index and compiler as the validation path.
+
+The intended data path is:
+
+`atomic/aggregate YAML declarations → schemas/index.yaml → compiler validation → release bundle → digest/signature verification`.
+
+A release bundle embeds the primitive specifications and records build/provenance digests; verification checks the bundle and its signature chain against a supplied trust root. This is a package-integrity mechanism for the declared model. It is not a domain-object generator: the repository explicitly marks schema/API/runtime code generation and complete semantic type checking as unimplemented. The distinction matters for the research question. A schema vocabulary can be stable and compositionally validated while a mapping into an external object's operational semantics remains incomplete.
+
+### What can be tested from the existing engineering work
+
+The current repository supports source-grounded questions about schema-level coverage: whether a target can be expressed using the fixed atoms and aggregate slots, which constraints are accepted by the compiler, and whether release verification detects modified bytes or an untrusted signing chain. It does not yet supply a frozen, representative external-object corpus or a validated semantic-loss metric. The Kubernetes Pod example is an implementation fixture, not evidence of broad coverage.
+
+The v0.3 study framing therefore separates three levels:
+
+1. **Syntactic acceptance:** the document conforms to the pinned schema and compiler rules.
+2. **Compositional representation:** the external object's fields and relations map to fixed primitives and aggregate slots without changing the core vocabulary.
+3. **Semantic adequacy:** the mapped model preserves the behavior, constraints, and distinctions needed for the target use.
+
+Only the first level is directly supported by the current validation gate. The second can be investigated with an explicitly sampled mapping corpus. The third requires domain-specific ground truth and counterexamples; it cannot be inferred from schema validity or a signed release.
+
+### Limits and falsification targets
+
+A mapping that requires a new atom or silently drops a target distinction is a counterexample to the fixed-vocabulary claim under the predeclared mapping rules. A mapping that validates but changes behavior is a semantic-loss counterexample. Conversely, successful mappings of a small hand-selected corpus establish only those examples. Future evaluation must report unsupported cases and mapping decisions, retain raw source objects and schema revisions, and distinguish compiler acceptance from semantic equivalence. No corpus experiment or claim promotion is reported here; CIR-02-C001 remains proposed.
