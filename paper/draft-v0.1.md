@@ -32,3 +32,18 @@ The repository records CIR-02-C001 as proposed with empty evidence and review re
 ## Limitations and next work
 
 The research question is broad until the corpus, unit of analysis, and loss metric are preregistered. The listed standards are search seeds, not proof of novelty or prior-art coverage. The next step is a protocol and corpus proposal, followed by critical review before mapping results are inspected.
+
+
+## Source-survey addendum (v0.2 · 2026-12-13)
+
+### Existing CIC model and implementation evidence
+
+The [CIC primitives source repository at commit 411ce80](https://github.com/CentralInfraCore/cic-primitives/blob/411ce8070445b8ed16c7e62dfd216d5e2ebf13ad/README.md) defines eight atomic primitives and five aggregate primitives, with a stated schema-validation and signed-release workflow. The [registry's pinned v0.2.0 bundle documentation](https://github.com/CentralInfraCore/cic-schema-registry/blob/bc8759637ca89f15dd69f60ce1a236ea6ea9bfe2/general/primitives/cic-primitives/README.md) describes the primitive grammar as a jointly versioned release and explicitly records placeholder/concept slots and registry-resolution limitations. This is evidence that a concrete model and release artifact exist; it is not evidence that the model covers a representative external corpus or preserves all source-domain distinctions.
+
+The local CIC object-model checkout is explicitly marked as a rejected direction in its inspected commit, so its implementation history is contextual evidence, not the current model's acceptance or a benchmark result. No corpus-wide mapping evaluation has been established by this survey.
+
+### Initial related work (technical references; not a systematic review)
+
+The comparison should distinguish CIC's claimed compositional vocabulary from established schema and configuration systems. [YANG 1.1 (RFC 7950)](https://datatracker.ietf.org/doc/html/rfc7950) defines configuration, state, RPC, and notification data modeling. [CUE's constraint-based configuration model](https://cuelang.org/docs/introduction/) is a relevant alternative for composing and validating constraints. [Kubernetes Server-Side Apply](https://kubernetes.io/docs/reference/using-api/server-side-apply/) tracks field managers and ownership during declarative updates. These are standards/platform contracts, not interchangeable research benchmarks; their constructs need an explicit, version-pinned mapping protocol before comparison.
+
+This is an initial source map only. Corpus selection, semantic-loss criteria, counterexamples, and systematic prior-art coverage remain open. No expressiveness or novelty conclusion is drawn from the existence of the CIC schemas.
