@@ -1,6 +1,6 @@
 # Compositional Semantic Primitives for Heterogeneous Infrastructure Models
 
-**Working manuscript v0.11 · 2026-12-14**  
+**Working manuscript v0.13 · 2026-12-14**  
 **Research claim:** CIR-02-C001, proposed  
 **Confirmatory result:** none  
 **Review status:** draft; not peer reviewed
@@ -28,6 +28,19 @@ The current claim record, CIR-02-C001, remains proposed and references CIR-02-E0
 This manuscript is an initial technical comparison, not a systematic literature review or a novelty claim. YANG 1.1 (RFC 7950) defines configuration and state data, RPCs, notifications, ordering, defaults, and constraints. CUE provides a constraint-based language in which values are combined through unification, with defined behavior for defaults, field constraints, and closed structs. Kubernetes Server-Side Apply manages declarative field ownership and conflicts during API updates. Terraform Plugin Framework schemas distinguish attribute roles and plan behavior, including Sensitive, WriteOnly, null, and unknown values.
 
 These systems overlap with the research topic in schema, validation, constraints, and declarative configuration, but they are not interchangeable benchmarks. YANG is a data-modeling standard; CUE defines constraint composition; Server-Side Apply addresses update ownership; and Terraform's framework specifies provider-facing schema and planning behavior. A comparison requires an explicit, version-pinned corpus and source-grounded mapping rules. The present source survey does not show that CIC is more expressive or novel than any of these systems. NACM remains a prior-art search seed; it is not part of the four-family source audit reported here.
+
+### Existing cross-domain and formal configuration models
+
+The proposed novelty is not a general infrastructure model, a model-to-IaC translation, or the first formal analysis of configuration workflows. DOML explicitly provides a technology-independent, layered DevOps modeling language and mappings toward existing IaC technologies (Chiari et al., *Information Systems* 125, 2024, [DOI 10.1016/j.is.2024.102422](https://doi.org/10.1016/j.is.2024.102422); [publisher full-text record](https://repositum.tuwien.at/bitstream/20.500.12708/203669/1/Chiari-2024-Information%20Systems-vor.pdf)). Shambaugh, Weiss, and Guha’s *Rehearsal* gives Puppet a formal semantics and uses determinacy analysis and SMT-based checks to find configuration problems; it is a direct counterexample to any broad claim that declarative infrastructure configurations have not been formally analyzed (PLDI 2016, [paper](https://arxiv.org/abs/1509.05100)).
+
+Khebbeb, Merle, and Salaün transform TOSCA workflows to BPMN and automatically analyze functional, architectural, and execution-time properties on realistic applications (2026, [DOI 10.1002/spe.70065](https://doi.org/10.1002/spe.70065)). The publisher page exposed the abstract, bibliographic record, data-availability statement, and references; the complete article body was not independently retrieved for this review. Their result nevertheless rules out a broad “first automated formal verification of infrastructure workflows” claim. The article reports data available on request, which limits immediate replication from the public record.
+
+These systems differ in language, target semantics, and evaluation object. The candidate CIC question is narrower: on a corpus whose semantic distinctions are defined independently of CIC, can a fixed compositional vocabulary represent them, can the existing toolchain realize them, and does the representation preserve their source-defined consequences at what structural cost? This remains unmeasured. An opaque, unrestricted behavior field could make representability vacuous; the relevant comparison must therefore include compositional constraints and semantic checks, not just successful parsing or declaration counts.
+
+
+### Gap-closure finding: automated workflow verification is established prior art
+
+The targeted comparison confirms that TOSCA workflow analysis is a close counterexample to broad novelty language. Khebbeb, Merle, and Salaün translate TOSCA workflows to BPMN and automatically analyze functional, architectural, and execution-time properties on realistic applications (2026; comparison based on the publisher abstract and bibliographic record; full text not retrieved, [DOI 10.1002/spe.70065](https://doi.org/10.1002/spe.70065)). The Wiley record exposed the abstract, citation, references, and a data-availability statement; the complete article body and its data were not retrieved here. The work therefore rules out “first automated formal verification of infrastructure workflows,” but it does not answer whether a fixed compositional primitive set preserves a source-defined semantic distinction across independently sampled domains. That remaining question still depends on the independent corpus and explicit mapping rules; no mapping result is reported in this manuscript. Until those exist, the candidate contribution is a proposed measurement framework, not demonstrated representational superiority. The TOSCA study's data-on-request status also means its reported evaluation cannot be independently reconstructed from the public record alone.
 
 ## 3. Method and study design
 
@@ -141,3 +154,9 @@ The supplementary package should be read with the machine-readable `CIR-02-E001`
 5. Kubernetes, [v1.34.0 source at commit f28b4c9efbca5c5c0af716d9f2d5702667ee8a45](https://github.com/kubernetes/kubernetes/tree/f28b4c9efbca5c5c0af716d9f2d5702667ee8a45), including pkg/apis/apps/v1/defaults.go and staging/src/k8s.io/api/apps/v1/types.go; [Server-Side Apply documentation](https://kubernetes.io/docs/reference/using-api/server-side-apply/).
 6. HashiCorp, [Terraform Plugin Framework v1.19.0 at commit c7ac25e86333d194946fb5e3fd1114e7d101fc23](https://github.com/hashicorp/terraform-plugin-framework/tree/c7ac25e86333d194946fb5e3fd1114e7d101fc23): resource/schema/string_attribute.go blob 749b5d65bdedd2afe77bed92f158ee7f8708a2ca; resource/schema/stringplanmodifier/use_state_for_unknown.go blob 0de0069bce47d1ef8bb165375bcff0695c8e0166; and resource/schema/stringplanmodifier/use_state_for_unknown_test.go blob e756e6f1e41a9e24728f0202f27da3a3d74b693a.
 7. CentralInfraResearch, [CIR-02-SOURCE-FRAME-001](https://github.com/CentralInfraResearch/semantic-primitives/blob/170ee976c77122a89fd972ac63f03b43bddd4bac/experiments/evidence/CIR-02-SOURCE-FRAME-001.md) and [CIR-02-SOURCE-INVENTORY-002](https://github.com/CentralInfraResearch/semantic-primitives/blob/170ee976c77122a89fd972ac63f03b43bddd4bac/experiments/evidence/CIR-02-SOURCE-INVENTORY-002.md), pinned evidence records.
+
+### Additional literature reviewed
+
+- Chiari, M., et al. (2024). DOML: A new modeling approach to Infrastructure-as-Code. *Information Systems*, 125, 102422. https://doi.org/10.1016/j.is.2024.102422.
+- Shambaugh, R., Weiss, A., & Guha, A. (2016). Rehearsal: A Configuration Verification Tool for Puppet. *Proceedings of PLDI 2016*, 416–430. https://arxiv.org/abs/1509.05100.
+- Khebbeb, O., Merle, P., & Salaün, G. (2026). Visualisation and Automated Formal Verification of TOSCA Workflows. *Software: Practice and Experience*, 56(7), 908–927. https://doi.org/10.1002/spe.70065.

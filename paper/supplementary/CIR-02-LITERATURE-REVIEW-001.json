@@ -1,0 +1,209 @@
+{
+  "schema": "cir-literature-review-records/v1",
+  "topic": "CIR-02",
+  "phase": "CIR-LITERATURE-REVIEW-001",
+  "manuscript_version": "v0.13",
+  "baseline_commit": "5ffbdde6",
+  "baseline_files": {
+    "english": {
+      "path": "paper/draft-v0.1.md",
+      "blob_sha": "f5ed95f1487f94708e8d15fc83f9b5a61ea034a6"
+    },
+    "hungarian": {
+      "path": "paper/hu/manuscript.md",
+      "blob_sha": "4a39d8cf5f73b937d0fe85bdf47aad25afa5786a"
+    }
+  },
+  "review_date": "2026-12-14",
+  "search_design": "targeted narrative review with selected backward and forward citation chasing; not systematic or exhaustive",
+  "questions": [
+    "Which prior languages already provide cross-IaC modeling or composition?",
+    "What configuration systems have formal semantics/verification?",
+    "What work verifies TOSCA workflow behavior and properties?",
+    "What dimensions distinguish representation from semantic preservation?"
+  ],
+  "search_terms": [
+    "DOML Infrastructure-as-Code model",
+    "Puppet configuration formal verification Rehearsal",
+    "TOSCA workflow model checking formal verification",
+    "heterogeneous infrastructure metamodel expressiveness"
+  ],
+  "discovery_channels": [
+    "Information Systems/ScienceDirect and author repository",
+    "PLDI/ACM and arXiv",
+    "Wiley/SPE",
+    "HAL",
+    "selected references"
+  ],
+  "selection": {
+    "include": [
+      "Primary peer-reviewed research or normative standards directly relevant to the stated research question",
+      "Work providing formal models, methods, empirical results, or explicit counterevidence"
+    ],
+    "exclude": [
+      "Secondary commentary as evidence for study findings",
+      "Sources whose only connection is broad keyword overlap"
+    ],
+    "screening_counts": "NOT_RECORDED; search was not a systematic review"
+  },
+  "records": [
+    {
+      "authors": [
+        "Michele Chiari",
+        "Bin Xiang",
+        "Sergio Canzoneri",
+        "Galia Novakova Nedeltcheva",
+        "Elisabetta Di Nitto",
+        "Lorenzo Blasi",
+        "Debora Benedetto",
+        "Laurentiu Niculut",
+        "Igor Škof"
+      ],
+      "title": "DOML: A new modeling approach to Infrastructure-as-Code",
+      "year": 2024,
+      "venue": "Information Systems 125, 102422",
+      "doi": "10.1016/j.is.2024.102422",
+      "url": "https://doi.org/10.1016/j.is.2024.102422",
+      "access_level": "full_text_read",
+      "access_url": "https://repositum.tuwien.at/bitstream/20.500.12708/203669/1/Chiari-2024-Information%20Systems-vor.pdf",
+      "sections_pages_reviewed": [
+        "abstract",
+        "§§1–6",
+        "evaluation/examples",
+        "related work"
+      ],
+      "research_question": "Can one layered, technology-independent model cover deployment and map to multiple IaC languages?",
+      "formal_model": "Layered DevOps Modeling Language with technology-independent deployment abstractions and target mappings.",
+      "methodology": "Language design, mapping/generation, examples and case study compared with Ansible/Terraform/Cloudify.",
+      "population": "Examples and a case study are reported; no sample count is asserted in this record.",
+      "results": "Presents a layered cross-IaC modeling language, mappings, examples and a case study.",
+      "validity_conditions": [
+        "Coverage depends on the selected abstractions and target mappings"
+      ],
+      "limitations": [
+        "Model-to-IaC coverage does not itself establish semantic preservation across arbitrary domains"
+      ],
+      "relation_to_CIR": "Closest prior cross-IaC metamodel.",
+      "novelty_effect": "Falsifies generic novelty of technology-independent compositional infrastructure modeling."
+    },
+    {
+      "authors": [
+        "Rian Shambaugh",
+        "Aaron Weiss",
+        "Arjun Guha"
+      ],
+      "title": "Rehearsal: A Configuration Verification Tool for Puppet",
+      "year": 2016,
+      "venue": "PLDI 2016, 416–430",
+      "doi": null,
+      "url": "https://arxiv.org/abs/1509.05100",
+      "access_level": "full_text_read",
+      "access_url": "https://arxiv.org/abs/1509.05100",
+      "sections_pages_reviewed": [
+        "abstract",
+        "introduction",
+        "formal Puppet semantics",
+        "analysis/evaluation"
+      ],
+      "research_question": "Can Puppet configurations be statically analyzed for determinacy and configuration errors?",
+      "formal_model": "Formal semantics for Puppet resources and configuration behavior; SMT-based checks.",
+      "methodology": "Static analyses and evaluation on real Puppet configurations.",
+      "population": "Real-world Puppet configurations; exact size not asserted here.",
+      "results": "Detects configuration issues including nondeterminacy using formal semantics and SMT.",
+      "validity_conditions": [
+        "Findings depend on modeled Puppet subset and encoded semantics"
+      ],
+      "limitations": [
+        "Puppet-specific; not a general cross-domain primitive corpus"
+      ],
+      "relation_to_CIR": "Prior formal treatment of configuration semantics and tool-supported checking.",
+      "novelty_effect": "Falsifies broad novelty of formal semantic analysis of declarative infrastructure."
+    },
+    {
+      "authors": [
+        "Ouadie Khebbeb",
+        "Philippe Merle",
+        "Gwen Salaün"
+      ],
+      "title": "Visualisation and Automated Formal Verification of TOSCA Workflows",
+      "year": 2026,
+      "venue": "Software: Practice and Experience 56(7), 908–927",
+      "doi": "10.1002/spe.70065",
+      "url": "https://doi.org/10.1002/spe.70065",
+      "access_level": "publisher_page_and_abstract_plus_references; body not fully retrieved",
+      "access_url": "https://onlinelibrary.wiley.com/doi/10.1002/spe.70065",
+      "sections_pages_reviewed": [
+        "publisher abstract",
+        "bibliographic record",
+        "data availability statement",
+        "reference list"
+      ],
+      "research_question": "Can TOSCA workflows be visualized and automatically checked for functional, architectural and timing properties?",
+      "formal_model": "Transformation from TOSCA workflows to BPMN with automated verification.",
+      "methodology": "Automated transformation and verification; realistic applications.",
+      "population": "Realistic applications; exact sample count not established from accessed sections.",
+      "results": "Reports reasonable-time verification on realistic applications; data available on request.",
+      "validity_conditions": [
+        "Depends on transformation and property models"
+      ],
+      "limitations": [
+        "Full body not retrieved; public data not directly downloadable per publisher statement"
+      ],
+      "relation_to_CIR": "Prior formal verification of infrastructure deployment workflows.",
+      "novelty_effect": "Falsifies broad claim of first formal verification of IaC/TOSCA workflows."
+    }
+  ],
+  "comparative_axes": [
+    "operational mechanism",
+    "semantics and decision boundary",
+    "formal model and assumptions",
+    "empirical population and outcome"
+  ],
+  "novelty_boundary": "Candidate contribution is provisional and narrowed by the listed prior work; no priority or novelty claim is established.",
+  "limitations": [
+    "Targeted narrative and citation-chained search, not systematic; TOSCA full body was not retrieved.",
+    "Citation chasing was selective, not exhaustive.",
+    "Access status is stated per record; inaccessible full text was not inferred from abstract.",
+    "This targeted gap-closure pass is selective, not systematic or exhaustive; forward citation chasing and full-text access remain incomplete where recorded."
+  ],
+  "claim_status": "proposed",
+  "experiments_started": false,
+  "claim_promoted": false,
+  "citation_chasing": [
+    {
+      "seed": "DOML (2024)",
+      "direction": "backward",
+      "followed": "EDMM and prior IaC modeling approaches discussed in DOML §§2–3.",
+      "relation": "technology-independent deployment metamodel antecedents"
+    },
+    {
+      "seed": "Rehearsal (2016)",
+      "direction": "backward",
+      "followed": "Configuration-language analyses cited in the PLDI paper; the paper’s formal semantics and determinacy analysis were reviewed.",
+      "relation": "formal verification of declarative configuration"
+    },
+    {
+      "seed": "TOSCA Workflow Verification (2026)",
+      "direction": "backward",
+      "followed": "TOSCA Simple Profile YAML 1.3, branching bisimulation and confluence/model-checking references listed by the publisher record.",
+      "relation": "workflow language and verification foundations; citation details not exhaustively audited"
+    }
+  ],
+  "deduplication_policy": "Deduplicate versions/records that refer to the same underlying study by DOI and work identity; an expanded journal version and conference version are one evidence family, not independent evidence. Distinct studies are not pooled solely because they share authors or topic.",
+  "gap_closure": {
+    "scope": "Targeted literature gap closure only; this does not repeat the prior search and is not systematic or exhaustive.",
+    "high_impact_findings": [
+      "Existing DOML, Rehearsal and TOSCA work rule out broad novelty for IaC modeling and automated workflow verification.",
+      "Still unresolved: independent semantic corpus and measured compositional representability/preservation; no mapping is performed in this phase."
+    ],
+    "manuscript_impact": "Remove broad priority/firstness implications; retain only a precise, source-pinned question distinct in unit, semantics and evaluation outcome.",
+    "closure_criteria": [
+      "Complete direct construct/definition comparison against closest prior models",
+      "Record access level for every cited source and do not infer unavailable full text",
+      "Independent critical review of source interpretation",
+      "Keep new empirical work and original claims separate"
+    ],
+    "external_collaboration": "Independent semantic-corpus coder still needed before any mapping claim.",
+    "status": "targeted_gap_findings_integrated; literature closure not claimed"
+  }
+}
