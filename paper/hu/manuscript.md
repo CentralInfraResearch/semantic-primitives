@@ -1,6 +1,6 @@
 # Kompozicionális szemantikai primitívek heterogén infrastruktúramodellekhez
 
-**Munkakézirat v0.10 · 2026-12-14**  
+**Munkakézirat v0.11 · 2026-12-14**  
 **Kutatási állítás:** CIR-02-C001, proposed  
 **Megerősítő eredmény:** nincs  
 **Review-státusz:** draft; szakmai lektorálás még nem történt
@@ -123,6 +123,8 @@ A CIC Primitives konkrét kompozicionális szókészletet, valamint ellenőrizhe
 A történeti modell- és validációs megfigyelések a CIR-02 evidencia-dossziéban felsorolt forrásrevíziókhoz kötődnek. A jelenlegi rögzített primitívmodell nyolc atomot és öt aggregált formát tartalmaz. A történeti grammar-issue öt regiszterfájlban 109 findingot közöl, miközben négy tételes kategóriája összesen 85; a javítás előtti nyers checker-kimenet nem érhető el, a 24-es eltérés feloldatlan. A #146 PR a javítás utáni, nulla találatos futásról számol be, ez azonban nem egyezteti össze az eredeti összesítést. Egyik szám sem jelent független szemantikai kontrasztokat. A 14 beültetett leképezési hiba kilenc fixture-esethez tartozó tesztkontroll, nem függetlenül mintavett ground-truth korpusz. A tartományi repositoryk másolatai a verziótörténetet mutatják, nem független ismétlések.
 
 A második forrásleltár feltáró, egykódolós, nem vak és nem volt előre befagyasztva a leképezés előtt. Egyes nyers upstream bájtdigestek nem érhetők el, ezért UNKNOWN státuszban maradnak. A dosszié forráslinkjei és rekordazonosítói lehetővé teszik az ellenőrzést, de önmagukban nem reprodukálják a történeti fejlesztési döntéseket és nem igazolják a külső szemantikai lefedettséget. Korpuszleképezésről vagy megerősítő mérésről nem számolunk be.
+
+A géppel olvasható számegyeztetés a [CIR-02-109-85-reconciliation.json](../supplementary/CIR-02-109-85-reconciliation.json) fájlban található. A 109-et az issue-ban közölt összesítésként, a 85-öt tételesen ellenőrizhető részösszegként, a 24-et pedig az eredeti checker-kimenet hiánya miatt feloldatlanként rögzíti. A később közölt nulla-találatos ellenőrzés nem pótolja a hiányzó eredeti kimenetet.
 
 ## Kiegészítő artifactok
 
