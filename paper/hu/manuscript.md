@@ -1,6 +1,6 @@
 # Kompozicionális szemantikai primitívek heterogén infrastruktúramodellekhez
 
-**Munkakézirat v0.9 · 2026-12-14**  
+**Munkakézirat v0.10 · 2026-12-14**  
 **Kutatási állítás:** CIR-02-C001, proposed  
 **Megerősítő eredmény:** nincs  
 **Review-státusz:** draft; szakmai lektorálás még nem történt
@@ -21,7 +21,7 @@ A kutatási kérdés:
 
 A kérdés csak akkor falszifikálható, ha a reprezentálhatóságot és a megőrzést a CIC-leképezéstől függetlenül megállapított forrásszemantika alapján értékeljük. A fagyasztott leképezési szabály szerint a primitívbővítést igénylő, kihagyott vagy eltérő következményre leképezett különbség az állítás ellen szólhat. Ezzel szemben egy érvényes séma vagy egy kézzel kiválasztott példa sikeres leképezése nem bizonyít széles körű lefedettséget.
 
-A CIR-02-C001 állításrekord továbbra is proposed, evidencia- és review-hivatkozás nélkül. A repository-integritás validátora a rekord szerkezetét és konzisztenciáját ellenőrzi; a kutatási állítás igazságát nem.
+A CIR-02-C001 állításrekord továbbra is proposed, és a CIR-02-E001 kontextuális történeti evidenciára hivatkozik; review-hivatkozása nincs. A repository-integritás validátora a rekord szerkezetét és konzisztenciáját ellenőrzi; a kutatási állítás igazságát nem.
 
 ## 2. Kapcsolódó munkák
 
