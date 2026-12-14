@@ -26,7 +26,7 @@
       "family": "C2-domain-model-history",
       "role": "core primitive model and earlier design choices",
       "raw_sha256": "UNKNOWN:not rehashed in this integration pass",
-      "relation": "partial"
+      "relation": "contextual"
     },
     {
       "id": "C2-YANG",
@@ -70,7 +70,7 @@
       "family": "C2-domain-model-history",
       "role": "block-volume model and rejected StorageBucket-specific approach",
       "raw_sha256": "UNKNOWN:not rehashed in this integration pass",
-      "relation": "partial"
+      "relation": "mixed"
     },
     {
       "id": "C2-KUBERNETES",
@@ -92,7 +92,19 @@
       "family": "C2-registry-validation",
       "role": "real-corpus grammar/coverage findings, seeded mapping controls and reviewer corrections",
       "raw_sha256": "UNKNOWN:individual CI artifacts not rehashed in this pass",
-      "relation": "contradictory"
+      "relation": "mixed"
+    },
+    {
+      "id": "C2-STORAGE-REJECTION-PR3",
+      "repository": "CentralInfraCore/cic-storage",
+      "commit": "UNKNOWN",
+      "revision_status": "closed unmerged PR; exact head SHA not captured",
+      "path": "pull/3",
+      "url": "https://github.com/CentralInfraCore/cic-storage/pull/3",
+      "family": "C2-domain-model-history",
+      "role": "rejected provider-specific StorageBucket model proposal",
+      "relation": "counterevidence/contextual",
+      "raw_sha256": "UNKNOWN:not rehashed in this pass"
     }
   ],
   "deduplication": {

@@ -90,6 +90,12 @@ A repository primitívdeklarációkat, index/fordító-validációs utat, releas
 
 A kezdeti forráskeret és a második audit ezért a vizsgálat bemenetei, nem megerősítő eredmények. CIC-leképezés nem történt, a modell reprezentálhatóságának, implementációs megvalósításának vagy szemantikai megőrzésének arányát nem mértük.
 
+## Történeti evidencia integrálása
+
+A történeti tartományi ágak és registry-változtatások egymást követő modellezési döntéseket, elvetett szolgáltatóspecifikus absztrakciókat, verzió- és útvonaljavításokat, valamint validátori vakfoltokat dokumentálnak. A valós registryn futtatott grammar-ellenőrzés öt fájlban 109 eltérést jelzett; a későbbi javításokat és lefedettségi módosításokat a meglévő korpuszon tesztelték. Egy külön mapping-applier tesztkészlet kiválasztott fixture-ökön 14 beültetett hibát észlelt. Ezek a vizsgálatok a tesztelt nyelvtant és leképezési eszközöket jellemzik. Nem bizonyítják a tartományi szemantika megőrzését: a 109 jelzés nem 109 független szemantikai egység, a 14 beültetett hiba pedig kiválasztott mutációs halmaz. Továbbra is szükséges a CIC-leképezéstől független, rögzített nevező és a leképezések adjudikációja.
+
+A tételenkénti eredet, hatókör, kapcsolat, forrásrevízió, deduplikációs család és korlát a [történeti evidencia-dossziéban](../../artifacts/CIR-02-E001-dossier.json) található. A dosszié evidenciaindex, nem helyettesíti a rögzített upstream forrásokat. Az ebben a körben nem ellenőrzött nyers upstream SHA-256 értékek UNKNOWN státuszban maradnak.
+
 ## 6. Diszkusszió
 
 A fő módszertani kockázat a körkörösség: ha a szemantikai nevezőt abból vezetjük le, amit a jelenlegi CIC-szókészlet kifejez, akkor a modell saját maga határozza meg a tesztjét. A forrásaudit ezt a konkrét függést úgy kerüli, hogy a jelöltkülönbségeket külső forrásokból azonosítja, a leképezés előtt. A második leltár azonban nem vak és egyetlen kódoló készítette; az első hét sor már ismert volt. Ez nem teljesíti a protokoll két független leltárt előíró kapuját.
@@ -111,12 +117,6 @@ A megengedett reprezentációk költségét leíró jelleggel is rögzíteni kel
 ## 8. Következtetés
 
 A CIC Primitives konkrét kompozicionális szókészletet, valamint ellenőrizhető séma-validációs és aláírtkiadási útvonalat biztosít. A feltáró audit olyan, forrásból levezetett szemantikai különbségeket azonosít, amelyeket egy jövőbeli vizsgálat tesztelhet; egyúttal megmutatja, miért nem kezelhetők a jelöltsorok nevezőként. A jelenlegi evidencia nem igazolja, hogy a modell lefedi a heterogén infrastruktúra-objektumokat vagy megőrzi forrásszemantikájukat. A CIR-02-C001 státusza proposed, megerősítő eredmény nincs. A következő érvényes empirikus lépés a forráskeret és a szemantikai leltár befejezése és független felülvizsgálata, még a korpusz rögzítése és a CIC-leképezés megkezdése előtt.
-
-## Történeti evidencia integrálása
-
-A történeti tartományi ágak és registry-változtatások egymást követő modellezési döntéseket, elvetett szolgáltatóspecifikus absztrakciókat, verzió- és útvonaljavításokat, valamint validátori vakfoltokat dokumentálnak. A valós registryn futtatott grammar-ellenőrzés öt fájlban 109 eltérést jelzett; a későbbi javításokat és lefedettségi módosításokat a meglévő korpuszon tesztelték. Egy külön mapping-applier tesztkészlet kiválasztott fixture-ökön 14 beültetett hibát észlelt. Ezek a vizsgálatok a tesztelt nyelvtant és leképezési eszközöket jellemzik. Nem bizonyítják a tartományi szemantika megőrzését: a 109 jelzés nem 109 független szemantikai egység, a 14 beültetett hiba pedig kiválasztott mutációs halmaz. Továbbra is szükséges a CIC-leképezéstől független, rögzített nevező és a leképezések adjudikációja.
-
-A tételenkénti eredet, hatókör, kapcsolat, forrásrevízió, deduplikációs család és korlát a [történeti evidencia-dossziéban](../../artifacts/CIR-02-E001-dossier.json) található. A dosszié evidenciaindex, nem helyettesíti a rögzített upstream forrásokat. Az ebben a körben nem ellenőrzött nyers upstream SHA-256 értékek UNKNOWN státuszban maradnak.
 
 ## Hivatkozások
 

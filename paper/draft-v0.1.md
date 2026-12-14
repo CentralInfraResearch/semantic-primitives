@@ -94,6 +94,12 @@ The repository includes primitive declarations, an index/compiler validation pat
 
 The initial source frame and second audit therefore provide study inputs rather than confirmatory findings. No CIC mapping has been performed, and no model-representability, implementation-realization, or semantic-preservation rate has been measured.
 
+## Historical evidence integration
+
+Historical domain branches and registry changes document successive modeling choices, rejected provider-specific abstractions, version/path corrections and validator blind spots. The real registry grammar pass reported 109 findings across five files; later fixes and coverage changes were tested against the existing corpus. A separate mapping-applier suite detected 14 seeded defects in selected fixtures. These results characterize tested grammar and mapping tooling. They do not establish that the models preserve an independently defined domain semantics: the 109 diagnostics are not independent semantic units, and the 14 seeded defects are a selected mutation set. A frozen, mapping-independent semantic denominator and adjudicated mapping study remain necessary.
+
+The item-level provenance, scope, relation, source revision, deduplication family and limitations are recorded in [the historical evidence dossier](../artifacts/CIR-02-E001-dossier.json). The dossier is an evidence index, not a substitute for the pinned upstream records. Raw upstream SHA-256 values not available in this pass remain marked UNKNOWN.
+
 ## 6. Discussion
 
 The principal methodological risk is circularity: deriving the semantic denominator from whatever the current CIC vocabulary happens to express would make the model define its own test. The source audit avoids that specific dependence by identifying candidate contrasts from external source material before mapping. However, the second inventory is non-blind and single-coder; the first seven-row inventory had already been read. It cannot satisfy the protocol’s two-independent-inventory gate.
@@ -113,12 +119,6 @@ The external source review did not execute the CUE, Kubernetes, or Terraform tes
 ## 8. Conclusion
 
 CIC Primitives provides a concrete compositional vocabulary and an inspectable schema-validation and signed-release path. The exploratory audit identifies source-grounded semantic contrasts that a future evaluation could test, while also showing why candidate rows cannot be treated as a denominator. The present evidence does not establish that the model covers heterogeneous infrastructure objects or preserves their source semantics. CIR-02-C001 remains proposed, with no confirmatory result. The next valid empirical step is to complete and independently review the source frame and semantic inventory before freezing a corpus or beginning CIC mapping.
-
-## Historical evidence integration
-
-Historical domain branches and registry changes document successive modeling choices, rejected provider-specific abstractions, version/path corrections and validator blind spots. The real registry grammar pass reported 109 findings across five files; later fixes and coverage changes were tested against the existing corpus. A separate mapping-applier suite detected 14 seeded defects in selected fixtures. These results characterize tested grammar and mapping tooling. They do not establish that the models preserve an independently defined domain semantics: the 109 diagnostics are not independent semantic units, and the 14 seeded defects are a selected mutation set. A frozen, mapping-independent semantic denominator and adjudicated mapping study remain necessary.
-
-The item-level provenance, scope, relation, source revision, deduplication family and limitations are recorded in [the historical evidence dossier](../artifacts/CIR-02-E001-dossier.json). The dossier is an evidence index, not a substitute for the pinned upstream records. Raw upstream SHA-256 values not available in this pass remain marked UNKNOWN.
 
 ## References
 
