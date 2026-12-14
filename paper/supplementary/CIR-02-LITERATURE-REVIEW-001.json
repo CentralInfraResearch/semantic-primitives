@@ -2,7 +2,7 @@
   "schema": "cir-literature-review-records/v1",
   "topic": "CIR-02",
   "phase": "CIR-LITERATURE-REVIEW-001",
-  "manuscript_version": "v0.12",
+  "manuscript_version": "v0.13",
   "baseline_commit": "5ffbdde6",
   "baseline_files": {
     "english": {
@@ -163,7 +163,8 @@
   "limitations": [
     "Targeted narrative and citation-chained search, not systematic; TOSCA full body was not retrieved.",
     "Citation chasing was selective, not exhaustive.",
-    "Access status is stated per record; inaccessible full text was not inferred from abstract."
+    "Access status is stated per record; inaccessible full text was not inferred from abstract.",
+    "This targeted gap-closure pass is selective, not systematic or exhaustive; forward citation chasing and full-text access remain incomplete where recorded."
   ],
   "claim_status": "proposed",
   "experiments_started": false,
@@ -188,5 +189,21 @@
       "relation": "workflow language and verification foundations; citation details not exhaustively audited"
     }
   ],
-  "deduplication_policy": "Deduplicate versions/records that refer to the same underlying study by DOI and work identity; an expanded journal version and conference version are one evidence family, not independent evidence. Distinct studies are not pooled solely because they share authors or topic."
+  "deduplication_policy": "Deduplicate versions/records that refer to the same underlying study by DOI and work identity; an expanded journal version and conference version are one evidence family, not independent evidence. Distinct studies are not pooled solely because they share authors or topic.",
+  "gap_closure": {
+    "scope": "Targeted literature gap closure only; this does not repeat the prior search and is not systematic or exhaustive.",
+    "high_impact_findings": [
+      "Existing DOML, Rehearsal and TOSCA work rule out broad novelty for IaC modeling and automated workflow verification.",
+      "Still unresolved: independent semantic corpus and measured compositional representability/preservation; no mapping is performed in this phase."
+    ],
+    "manuscript_impact": "Remove broad priority/firstness implications; retain only a precise, source-pinned question distinct in unit, semantics and evaluation outcome.",
+    "closure_criteria": [
+      "Complete direct construct/definition comparison against closest prior models",
+      "Record access level for every cited source and do not infer unavailable full text",
+      "Independent critical review of source interpretation",
+      "Keep new empirical work and original claims separate"
+    ],
+    "external_collaboration": "Independent semantic-corpus coder still needed before any mapping claim.",
+    "status": "targeted_gap_findings_integrated; literature closure not claimed"
+  }
 }
