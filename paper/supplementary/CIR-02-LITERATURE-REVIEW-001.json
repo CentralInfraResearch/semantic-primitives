@@ -75,8 +75,8 @@
       "research_question": "Can one layered, technology-independent model cover deployment and map to multiple IaC languages?",
       "formal_model": "Layered DevOps Modeling Language with technology-independent deployment abstractions and target mappings.",
       "methodology": "Language design, mapping/generation, examples and case study compared with Ansible/Terraform/Cloudify.",
-      "population": "56 technologies considered in background/principles; examples and one case study for evaluation (verify exact denominator from full text before citing numerically).",
-      "results": "Presents a multi-layered model and mappings to existing IaC; reports examples and case study.",
+      "population": "Examples and a case study are reported; no sample count is asserted in this record.",
+      "results": "Presents a layered cross-IaC modeling language, mappings, examples and a case study.",
       "validity_conditions": [
         "Coverage depends on the selected abstractions and target mappings"
       ],
