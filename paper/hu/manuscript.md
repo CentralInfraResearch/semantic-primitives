@@ -1,6 +1,6 @@
 # Kompozicionális szemantikai primitívek heterogén infrastruktúramodellekhez
 
-**Munkakézirat v0.8 · 2026-12-14**  
+**Munkakézirat v0.9 · 2026-12-14**  
 **Kutatási állítás:** CIR-02-C001, proposed  
 **Megerősítő eredmény:** nincs  
 **Review-státusz:** draft; szakmai lektorálás még nem történt
