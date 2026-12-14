@@ -1,6 +1,6 @@
 # Compositional Semantic Primitives for Heterogeneous Infrastructure Models
 
-**Working manuscript v0.7 · 2026-12-13**  
+**Working manuscript v0.9 · 2026-12-14**  
 **Research claim:** CIR-02-C001, proposed  
 **Confirmatory result:** none  
 **Review status:** draft; not peer reviewed
@@ -38,6 +38,10 @@ The intended study has three independent outcome dimensions for each source-grou
 3. **Semantic preservation:** PRESERVED, LOSS, UNVERIFIABLE, or NOT_ASSESSABLE, based on whether a mapping retains the source-defined distinction and consequence.
 
 A distinction can be representable by the model yet not implemented by the pinned toolchain. A syntactically valid mapping can still lose semantics. The three outcomes must therefore be reported separately, with an end-to-end operational measure only as a supplement.
+
+For this study, a “fixed primitive set” must be operationally bounded before mapping: the admissible primitive types, slot grammar and constraints, composition operators, extension rules, and the operations by which a mapped model can be validated or interpreted must all be pinned. Merely storing an arbitrary opaque payload in a broadly typed `Contract` or `Behavior` slot is not sufficient evidence of semantic representation. Such a payload may preserve source bytes, but it does not count as an operationally represented distinction unless the frozen model and evaluator can inspect or enforce the relevant source-defined condition without a case-specific external interpreter. The source audit has not established that the current CIC fields are unrestricted in this way; this is a protocol safeguard, not an implementation finding.
+
+Representability will also be reported with descriptive complexity measures: primitive instances and declarations, composition links, maximum nesting depth, opaque or externally interpreted payload, and case-specific manual steps or code. These are secondary complexity outcomes, not additional denominator units. No complexity threshold is set after seeing mappings; any threshold must be fixed before mapping.
 
 The proposed semantic unit is a distinct, source-backed contrast attached to an eligible, version-pinned object: two states or operations whose source-defined consequences differ. Each record should identify its source location, context, minimal paired cases, expected consequence, dependencies, and mapping-independent criticality rationale. Candidate rows, source files, paired examples, and successful mappings are not denominator units by themselves.
 
@@ -94,7 +98,7 @@ The initial source frame and second audit therefore provide study inputs rather 
 
 The principal methodological risk is circularity: deriving the semantic denominator from whatever the current CIC vocabulary happens to express would make the model define its own test. The source audit avoids that specific dependence by identifying candidate contrasts from external source material before mapping. However, the second inventory is non-blind and single-coder; the first seven-row inventory had already been read. It cannot satisfy the protocol’s two-independent-inventory gate.
 
-The source frame also remains bounded to selected files and specification sections. It is not exhaustive for YANG, CUE, Kubernetes, or Terraform Plugin Framework, and the four families are not a representative sample of all infrastructure semantics. The twelve candidate rows cannot support a numeric denominator, prevalence estimate, coverage rate, or semantic-loss rate. A genuine independent inventory, source-frame boundary review, and explicit overlap adjudication remain necessary. The current provisional denominator proposal is a design choice for review, not a frozen rule.
+The source frame also remains bounded to selected files and specification sections. It is not exhaustive for YANG, CUE, Kubernetes, or Terraform Plugin Framework, and the four families are not a representative sample of all infrastructure semantics. The twelve candidate rows cannot support a numeric denominator, prevalence estimate, coverage rate, or semantic-loss rate. A genuinely independent inventory, source-frame boundary review, and explicit overlap adjudication remain necessary. The second inventory was mapping-independent but not blind or independently coded; agreement after exposure to the first list cannot substitute for a second coder. Mapping remains blocked until that gate is met. The study also has not yet frozen a complexity metric or shown whether apparently broad slots can be operationally interpreted without opaque, case-specific semantics. The current provisional denominator proposal is a design choice for review, not a frozen rule.
 
 The existing CIC implementation should be evaluated at distinct levels. Schema acceptance demonstrates conformance to the pinned schema and compiler rules. Compositional representation asks whether source fields and relationships can be expressed with the fixed atoms and aggregate slots. Semantic adequacy asks whether the mapping preserves behavior, constraints, defaults, ordering, state/configuration distinctions, and other source consequences. A signed release verifies the integrity and provenance of a model artifact; it does not establish semantic adequacy.
 
