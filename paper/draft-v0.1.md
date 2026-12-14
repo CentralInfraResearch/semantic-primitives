@@ -1,6 +1,6 @@
 # Compositional Semantic Primitives for Heterogeneous Infrastructure Models
 
-**Working manuscript v0.12 · 2026-12-14**  
+**Working manuscript v0.13 · 2026-12-14**  
 **Research claim:** CIR-02-C001, proposed  
 **Confirmatory result:** none  
 **Review status:** draft; not peer reviewed
@@ -40,7 +40,7 @@ These systems differ in language, target semantics, and evaluation object. The c
 
 ### Gap-closure finding: automated workflow verification is established prior art
 
-The targeted comparison confirms that TOSCA workflow analysis is a close counterexample to broad novelty language. Khebbeb, Merle, and Salaün translate TOSCA workflows to BPMN and automatically analyze functional, architectural, and execution-time properties on realistic applications (2026, §§/sections as exposed in the publisher record, [DOI 10.1002/spe.70065](https://doi.org/10.1002/spe.70065)). The Wiley record exposed the abstract, citation, references, and a data-availability statement; the complete article body and its data were not retrieved here. The work therefore rules out “first automated formal verification of infrastructure workflows,” but it does not answer whether a fixed compositional primitive set preserves a source-defined semantic distinction across independently sampled domains. That remaining question still depends on the independent corpus and explicit mapping rules; no mapping result is reported in this manuscript. Until those exist, the candidate contribution is a proposed measurement framework, not demonstrated representational superiority. The TOSCA study's data-on-request status also means its reported evaluation cannot be independently reconstructed from the public record alone.
+The targeted comparison confirms that TOSCA workflow analysis is a close counterexample to broad novelty language. Khebbeb, Merle, and Salaün translate TOSCA workflows to BPMN and automatically analyze functional, architectural, and execution-time properties on realistic applications (2026; comparison based on the publisher abstract and bibliographic record; full text not retrieved, [DOI 10.1002/spe.70065](https://doi.org/10.1002/spe.70065)). The Wiley record exposed the abstract, citation, references, and a data-availability statement; the complete article body and its data were not retrieved here. The work therefore rules out “first automated formal verification of infrastructure workflows,” but it does not answer whether a fixed compositional primitive set preserves a source-defined semantic distinction across independently sampled domains. That remaining question still depends on the independent corpus and explicit mapping rules; no mapping result is reported in this manuscript. Until those exist, the candidate contribution is a proposed measurement framework, not demonstrated representational superiority. The TOSCA study's data-on-request status also means its reported evaluation cannot be independently reconstructed from the public record alone.
 
 ## 3. Method and study design
 
