@@ -21,7 +21,7 @@ The research question is:
 
 The question is falsifiable only if representation and preservation are judged against source semantics established independently of the CIC mapping. A distinction that requires a new primitive, is omitted, or is mapped to a different consequence may count against the claim under a frozen mapping rule. Conversely, a valid schema or successful mapping of a hand-selected example is not evidence of broad coverage.
 
-The current claim record, CIR-02-C001, is still proposed and has no evidence or review references. The repository integrity validator checks record structure and consistency; it does not establish the truth of the research claim.
+The current claim record, CIR-02-C001, remains proposed and references CIR-02-E001 as contextual historical evidence; it has no review reference. The repository integrity validator checks record structure and consistency; it does not establish the truth of the research claim.
 
 ## 2. Related work
 
@@ -119,6 +119,16 @@ The external source review did not execute the CUE, Kubernetes, or Terraform tes
 ## 8. Conclusion
 
 CIC Primitives provides a concrete compositional vocabulary and an inspectable schema-validation and signed-release path. The exploratory audit identifies source-grounded semantic contrasts that a future evaluation could test, while also showing why candidate rows cannot be treated as a denominator. The present evidence does not establish that the model covers heterogeneous infrastructure objects or preserves their source semantics. CIR-02-C001 remains proposed, with no confirmatory result. The next valid empirical step is to complete and independently review the source frame and semantic inventory before freezing a corpus or beginning CIC mapping.
+
+## Reproducibility
+
+The historical model and validation observations are tied to the source revisions listed in the CIR-02 evidence dossier. The current pinned primitive model contains eight atoms and five aggregate forms. The reported 109 findings are structural validation findings in five registry files, not 109 independent semantic failures. The 14 seeded mapping defects belong to nine fixture cases and are test controls, not an independently sampled ground-truth corpus. Domain-repository copies are version history, not independent replications.
+
+The second source inventory was exploratory, single-coder, non-blind, and not frozen before mapping. Raw upstream byte digests are unavailable for some records and remain UNKNOWN. The dossier's source links and record identifiers enable inspection, but do not by themselves reproduce the historical development decisions or establish external semantic coverage. No corpus mapping or confirmatory measurement is reported.
+
+## Supplementary Artifacts
+
+The supplementary package should be read with the machine-readable `CIR-02-E001` evidence dossier and the pinned upstream records it identifies. It includes the source-frame candidate list, rejected provider-specific direction, registry/schema history, validator blind spots and corrections, and seeded fixture controls. Each item must retain its source revision, relation to the narrow historical case-study claim, and deduplication family. Raw upstream SHA-256 values not present in the pinned source remain UNKNOWN; this package must not be interpreted as a frozen corpus or a coverage dataset.
 
 ## References
 
