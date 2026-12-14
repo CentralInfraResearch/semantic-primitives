@@ -1,6 +1,6 @@
 # Compositional Semantic Primitives for Heterogeneous Infrastructure Models
 
-**Working manuscript v0.10 · 2026-12-14**  
+**Working manuscript v0.11 · 2026-12-14**  
 **Research claim:** CIR-02-C001, proposed  
 **Confirmatory result:** none  
 **Review status:** draft; not peer reviewed
@@ -125,6 +125,8 @@ CIC Primitives provides a concrete compositional vocabulary and an inspectable s
 The historical model and validation observations are tied to the source revisions listed in the CIR-02 evidence dossier. The current pinned primitive model contains eight atoms and five aggregate forms. The historical grammar issue reports 109 findings in five registry files, while its four itemized categories total 85; the raw pre-fix checker output is unavailable and the 24-item difference remains unresolved. PR #146 reports a later zero-finding run after fixes, which does not reconcile the original total. Neither count is a set of independent semantic contrasts. The 14 seeded mapping defects belong to nine fixture cases and are test controls, not an independently sampled ground-truth corpus. Domain-repository copies are version history, not independent replications.
 
 The second source inventory was exploratory, single-coder, non-blind, and not frozen before mapping. Raw upstream byte digests are unavailable for some records and remain UNKNOWN. The dossier's source links and record identifiers enable inspection, but do not by themselves reproduce the historical development decisions or establish external semantic coverage. No corpus mapping or confirmatory measurement is reported.
+
+The machine-readable reconciliation is included at [CIR-02-109-85-reconciliation.json](supplementary/CIR-02-109-85-reconciliation.json). It records 109 as the issue-reported total, 85 as the auditable itemized subtotal, and 24 as unresolved because the original checker output is unavailable. The later reported zero-finding check does not replace that missing output.
 
 ## Supplementary Artifacts
 
