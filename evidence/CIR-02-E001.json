@@ -2,7 +2,7 @@
   "id": "CIR-02-E001",
   "description": "Version-pinned historical evidence dossier. This digest covers the repository-local dossier artifact, not the upstream raw artifacts. Item-level claim relations and provenance are in artifacts/CIR-02-E001-dossier.json.",
   "path": "artifacts/CIR-02-E001-dossier.json",
-  "sha256": "8a2eb433b14218b12457ed72bb560d8cc805aec0d484ae8ceaccbd845753803f",
+  "sha256": "b2df516633902fb077025692e17fd9c3595382d1fceeca95be7417c7f4f04fb0",
   "source_repository": "CentralInfraCore/cic-schema-registry",
   "source_commit": "bc8759637ca89f15dd69f60ce1a236ea6ea9bfe2",
   "kind": "source"
