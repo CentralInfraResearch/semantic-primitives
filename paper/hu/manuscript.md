@@ -118,6 +118,16 @@ A megengedett reprezentációk költségét leíró jelleggel is rögzíteni kel
 
 A CIC Primitives konkrét kompozicionális szókészletet, valamint ellenőrizhető séma-validációs és aláírtkiadási útvonalat biztosít. A feltáró audit olyan, forrásból levezetett szemantikai különbségeket azonosít, amelyeket egy jövőbeli vizsgálat tesztelhet; egyúttal megmutatja, miért nem kezelhetők a jelöltsorok nevezőként. A jelenlegi evidencia nem igazolja, hogy a modell lefedi a heterogén infrastruktúra-objektumokat vagy megőrzi forrásszemantikájukat. A CIR-02-C001 státusza proposed, megerősítő eredmény nincs. A következő érvényes empirikus lépés a forráskeret és a szemantikai leltár befejezése és független felülvizsgálata, még a korpusz rögzítése és a CIC-leképezés megkezdése előtt.
 
+## Reprodukálhatóság
+
+A történeti modell- és validációs megfigyelések a CIR-02 evidencia-dossziéban felsorolt forrásrevíziókhoz kötődnek. A jelenlegi rögzített primitívmodell nyolc atomot és öt aggregált formát tartalmaz. A közölt 109 tétel öt regiszterfájl szerkezeti validációs findingja, nem 109 független szemantikai hiba. A 14 beültetett leképezési hiba kilenc fixture-esethez tartozó tesztkontroll, nem függetlenül mintavett ground-truth korpusz. A tartományi repositoryk másolatai a verziótörténetet mutatják, nem független ismétlések.
+
+A második forrásleltár feltáró, egykódolós, nem vak és nem volt előre befagyasztva a leképezés előtt. Egyes nyers upstream bájtdigestek nem érhetők el, ezért UNKNOWN státuszban maradnak. A dosszié forráslinkjei és rekordazonosítói lehetővé teszik az ellenőrzést, de önmagukban nem reprodukálják a történeti fejlesztési döntéseket és nem igazolják a külső szemantikai lefedettséget. Korpuszleképezésről vagy megerősítő mérésről nem számolunk be.
+
+## Kiegészítő artifactok
+
+A kiegészítő csomagot a gépi olvasású `CIR-02-E001` evidencia-dossziéval és az abban hivatkozott, rögzített upstream rekordokkal együtt kell olvasni. Tartalmazza a forráskeret jelöltlistáját, az elvetett provider-specifikus irányt, a regiszter- és sémaelőzményeket, a validator vakfoltjait és javításait, valamint a beültetett fixture-kontrollokat. Minden tételnél meg kell őrizni a forrásrevíziót, a szűk történeti esettanulmány-állításhoz fűződő kapcsolatot és a deduplikációs családot. A rögzített forrásban nem található nyers upstream SHA-256 értékek UNKNOWN státuszúak; a csomag nem tekinthető befagyasztott korpusznak vagy lefedettségi adathalmaznak.
+
 ## Hivatkozások
 
 1. CentralInfraCore, [CIC Primitives forrás a 411ce8070445b8ed16c7e62dfd216d5e2ebf13ad commitnál](https://github.com/CentralInfraCore/cic-primitives/tree/411ce8070445b8ed16c7e62dfd216d5e2ebf13ad).
