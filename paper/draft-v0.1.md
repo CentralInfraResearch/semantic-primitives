@@ -1,6 +1,6 @@
 # Compositional Semantic Primitives for Heterogeneous Infrastructure Models
 
-**Working manuscript v0.9 · 2026-12-14**  
+**Working manuscript v0.10 · 2026-12-14**  
 **Research claim:** CIR-02-C001, proposed  
 **Confirmatory result:** none  
 **Review status:** draft; not peer reviewed
