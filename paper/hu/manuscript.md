@@ -1,6 +1,6 @@
 # Kompozicionális szemantikai primitívek heterogén infrastruktúramodellekhez
 
-**Munkakézirat v0.7 · 2026-12-13**  
+**Munkakézirat v0.9 · 2026-12-14**  
 **Kutatási állítás:** CIR-02-C001, proposed  
 **Megerősítő eredmény:** nincs  
 **Review-státusz:** draft; szakmai lektorálás még nem történt
@@ -102,9 +102,11 @@ Egy Kubernetes workload jól szemlélteti a különbséget. Szerkezete, azonosí
 
 ## 7. Korlátok
 
-Ez feltáró forrásaudit és implementációelemzés, nem befejezett empirikus értékelés vagy szisztematikus szakirodalmi áttekintés. A forráskeret hiányos és nincs befagyasztva; a jelöltlistát egyetlen kódoló készítette nem vak módon; az átfedéseket és szemcsézettséget nem adjudikálták teljesen; CIC-leképezés és korpuszmérés nem történt. Lefedettségre, kifejezőképességre, szemantikai veszteségre, prevalenciára vagy fölényre vonatkozó állítás nem alátámasztott.
+Ez feltáró forrásaudit és implementációelemzés, nem befejezett empirikus értékelés vagy szisztematikus szakirodalmi áttekintés. A forráskeret hiányos és nincs befagyasztva; a jelöltlistát egyetlen kódoló készítette nem vak módon; az átfedéseket és szemcsézettséget nem adjudikálták teljesen; CIC-leképezés és korpuszmérés nem történt. Lefedettségre, kifejezőképességre, szemantikai veszteségre, prevalenciára vagy fölényre vonatkozó állítás nem alátámasztott. A második leltár sem vak vagy személyektől független: közös CIC-háttér mellett készült, ezért független forráskódolásnak nem tekinthető. A befagyasztás előtt rögzíteni kell a primitívkészlet és a megengedett kompozíció műveleti határait. Az átlátszatlan Contract/Behavior mező önmagában nem számít működő reprezentációnak; a forrásfeltételt a rögzített modellnek és értékelőnek külső, esetspecifikus értelmező nélkül kell tudnia vizsgálni vagy kikényszeríteni. A leképezés bonyolultságát külön, másodlagos mutatókkal kell jelenteni; ezek nem növelik a szemantikai nevezőt.
 
 A külső forrásreview nem futtatta a CUE-, Kubernetes- vagy Terraform-tesztkészleteket, nem indított Kubernetes API-szervert és nem futtatott Terraform-szolgáltatót végponttól végpontig. A forráskommentek, normatív szövegek és rögzített kódok csak a megadott hatókörű jelöltazonosítást támogatják. A lokálisan elvetett objektummodell-irány kontextuális adat, nem rögzített összehasonlító eredmény. A repository integritásellenőrzései a rekordokat és artifactokat validálják, nem a kutatási állítást. Független forráskódolásra, korpuszfagyasztásra, ground-truth szabályokra és leképezési adjudikációra továbbra is szükség van.
+
+A megengedett reprezentációk költségét leíró jelleggel is rögzíteni kell: primitívpéldányok és deklarációk száma, kompozíciós élek, maximális beágyazási mélység, átlátszatlan vagy külsőleg értelmezett tartalom, valamint esetspecifikus kézi lépések vagy kód. Ezek másodlagos komplexitási eredmények, nem új nevezőegységek; utólagos küszöb nem választható.
 
 ## 8. Következtetés
 

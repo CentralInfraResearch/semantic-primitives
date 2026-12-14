@@ -1,6 +1,6 @@
 # CIR-02-CORPUS-001 — Előzetes korpusz- és szemantikaitétel-protokoll
 
-**Verzió:** 0.1-draft  
+**Verzió:** 0.3-draft  
 **Állapot:** Review-tervezet, nem befagyasztva  
 **Claim:** CIR-02-C001 marad `proposed`  
 **Empirikus munka:** leképezés és mérés nem történt
@@ -107,6 +107,16 @@ A dokumentált ekvivalens transzformáció a `PRESERVED` bizonyítékának típu
 - End-to-end operatív lefedettség: azok a rekordok / `N`, amelyeknél egyszerre `REPRESENTABLE`, `IMPLEMENTED` és `PRESERVED`. Ez a mutató nem helyettesíti a három dimenzió külön közlését.
 
 Minden számláló és nevező szerepeljen összesen, forráscsalád, réteg és objektum szerint. Objektumszintű megfelelőség: minden előre kritikus különbségnél a három dimenzióban teljesítő objektumok / összes befagyasztott alkalmas objektum. A kritikalitást a mapping előtt kell rögzíteni. Nulla nevező esetén `N/A` szerepeljen, soha ne nulla arány.
+
+
+### 6.1 A rögzített primitívkészlet működési határa
+
+A „rögzített” készletet a nevezőzárás előtt konkrét, verzióhoz kötött szerződésként kell leírni: megengedett primitívtípusok és paraméterek; slotgrammatika és korlátozások; kompozíciós műveletek; bővítési szabályok; valamint a modell fölött engedélyezett validációs, lekérdezési és értelmezési műveletek. A leképezés nem hivatkozhat olyan esetspecifikus külső értelmezőre vagy rejtett szabályra, amely nincs a rögzített készletben.
+
+Az átlátszatlan `Contract`/`Behavior` vagy általános payload slotban tárolt forrásszöveg a forrás megőrzését igazolhatja, de önmagában nem számít működésileg reprezentáltnak. A különbség csak akkor `REPRESENTABLE`, ha a rögzített modell nyelvtana kifejezi a feltételeket, a kompozíciót és a releváns következményt, és az előre rögzített értelmező ezeket esetspecifikus kód nélkül ellenőrizni tudja. E szabály nem állítja, hogy a jelenlegi CIC-slotok tetszőlegesek lennének; ezt a mapping előtti szerződésvizsgálat dönti el.
+
+A leképezési költség jellemzésére külön, leíró másodlagos kimenetként rögzítsük: primitívpéldányok/deklarációk száma, kompozíciós élek, maximális mélység, átlátszatlan/külső értelmezésű payload, esetspecifikus kód és kézi lépések. Ezek nem változtatják meg a szemantikai nevezőt, és nem kapnak eredmények után választott küszöböt.
+
 ## 7. Kontrollok
 
 Két kontrollcsalád kell, külön a korpusz nevezőjétől:
@@ -124,4 +134,4 @@ Freeze után minden nevező-, mintavétel-, kódolás- vagy aggregációmódosí
 
 Korlátok: célzott korpusz nem becsül populációs prevalenciát; kettős leltár nem szünteti meg a szakértői értelmezést; kontrollok nem fednek le minden veszteséget; `PRESERVED` nem bizonyít végrehajtási viselkedést, ha a forrás nem ad viselkedési orákulumot; eredmény nem bizonyít újdonságot vagy fölényt YANG/CUE/Kubernetes rendszerekkel szemben.
 
-**Státusz:** review-tervezet; nincs befagyasztott korpusz, mapping vagy mérés. CIR-02-C001 marad `proposed`.
+**Státusz:** review-tervezet; nincs befagyasztott korpusz, mapping vagy mérés. A 0.2 változat rögzíti a primitívkészlet működési határát és a mapping-komplexitás leíró mérését; a forráskeret, a független leltár és az adjudikáció továbbra is blokkoló freeze-kapu. CIR-02-C001 marad `proposed`.
