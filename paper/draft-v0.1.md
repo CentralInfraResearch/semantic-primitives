@@ -1,6 +1,6 @@
 # Compositional Semantic Primitives for Heterogeneous Infrastructure Models
 
-**Working manuscript v0.9 · 2026-12-14**  
+**Working manuscript v0.11 · 2026-12-14**  
 **Research claim:** CIR-02-C001, proposed  
 **Confirmatory result:** none  
 **Review status:** draft; not peer reviewed
@@ -21,7 +21,7 @@ The research question is:
 
 The question is falsifiable only if representation and preservation are judged against source semantics established independently of the CIC mapping. A distinction that requires a new primitive, is omitted, or is mapped to a different consequence may count against the claim under a frozen mapping rule. Conversely, a valid schema or successful mapping of a hand-selected example is not evidence of broad coverage.
 
-The current claim record, CIR-02-C001, is still proposed and has no evidence or review references. The repository integrity validator checks record structure and consistency; it does not establish the truth of the research claim.
+The current claim record, CIR-02-C001, remains proposed and references CIR-02-E001 as contextual historical evidence; it has no review reference. The repository integrity validator checks record structure and consistency; it does not establish the truth of the research claim.
 
 ## 2. Related work
 
@@ -96,7 +96,7 @@ The initial source frame and second audit therefore provide study inputs rather 
 
 ## Historical evidence integration
 
-Historical domain branches and registry changes document successive modeling choices, rejected provider-specific abstractions, version/path corrections and validator blind spots. The real registry grammar pass reported 109 findings across five files; later fixes and coverage changes were tested against the existing corpus. A separate mapping-applier suite detected 14 seeded defects in selected fixtures. These results characterize tested grammar and mapping tooling. They do not establish that the models preserve an independently defined domain semantics: the 109 diagnostics are not independent semantic units, and the 14 seeded defects are a selected mutation set. A frozen, mapping-independent semantic denominator and adjudicated mapping study remain necessary.
+Historical domain branches and registry changes document successive modeling choices, rejected provider-specific abstractions, version/path corrections and validator blind spots. Issue #143 reports 109 grammar findings in five files, but its four itemized categories sum to 85 (47 + 27 + 10 + 1). The cited raw pre-fix checker output is not retained in the examined records, so the remaining 24 findings cannot be reconciled. PR #146 later reports fixing all 109 and a post-fix zero-finding run; that does not recover the original category breakdown. We therefore treat 109 as a reported total and 85 as the auditable itemized subtotal, not as interchangeable counts. A separate mapping-applier suite detected 14 seeded defects in selected fixtures. These results characterize a bounded grammar-validation episode and selected mapping controls; they do not establish semantic preservation or a corpus-wide denominator. The count reconciliation and its pinned sources are recorded in [the evidence note](../experiments/evidence/CIR-02-REGISTRY-109-85-RECONCILIATION-001.md).
 
 The item-level provenance, scope, relation, source revision, deduplication family and limitations are recorded in [the historical evidence dossier](../artifacts/CIR-02-E001-dossier.json). The dossier is an evidence index, not a substitute for the pinned upstream records. Raw upstream SHA-256 values not available in this pass remain marked UNKNOWN.
 
@@ -119,6 +119,18 @@ The external source review did not execute the CUE, Kubernetes, or Terraform tes
 ## 8. Conclusion
 
 CIC Primitives provides a concrete compositional vocabulary and an inspectable schema-validation and signed-release path. The exploratory audit identifies source-grounded semantic contrasts that a future evaluation could test, while also showing why candidate rows cannot be treated as a denominator. The present evidence does not establish that the model covers heterogeneous infrastructure objects or preserves their source semantics. CIR-02-C001 remains proposed, with no confirmatory result. The next valid empirical step is to complete and independently review the source frame and semantic inventory before freezing a corpus or beginning CIC mapping.
+
+## Reproducibility
+
+The historical model and validation observations are tied to the source revisions listed in the CIR-02 evidence dossier. The current pinned primitive model contains eight atoms and five aggregate forms. The historical grammar issue reports 109 findings in five registry files, while its four itemized categories total 85; the raw pre-fix checker output is unavailable and the 24-item difference remains unresolved. PR #146 reports a later zero-finding run after fixes, which does not reconcile the original total. Neither count is a set of independent semantic contrasts. The 14 seeded mapping defects belong to nine fixture cases and are test controls, not an independently sampled ground-truth corpus. Domain-repository copies are version history, not independent replications.
+
+The second source inventory was exploratory, single-coder, non-blind, and not frozen before mapping. Raw upstream byte digests are unavailable for some records and remain UNKNOWN. The dossier's source links and record identifiers enable inspection, but do not by themselves reproduce the historical development decisions or establish external semantic coverage. No corpus mapping or confirmatory measurement is reported.
+
+The machine-readable reconciliation is included at [CIR-02-109-85-reconciliation.json](supplementary/CIR-02-109-85-reconciliation.json). It records 109 as the issue-reported total, 85 as the auditable itemized subtotal, and 24 as unresolved because the original checker output is unavailable. The later reported zero-finding check does not replace that missing output.
+
+## Supplementary Artifacts
+
+The supplementary package should be read with the machine-readable `CIR-02-E001` evidence dossier and the pinned upstream records it identifies. It includes the source-frame candidate list, rejected provider-specific direction, registry/schema history, validator blind spots and corrections, and seeded fixture controls. Each item must retain its source revision, relation to the narrow historical case-study claim, and deduplication family. Raw upstream SHA-256 values not present in the pinned source remain UNKNOWN; this package must not be interpreted as a frozen corpus or a coverage dataset.
 
 ## References
 

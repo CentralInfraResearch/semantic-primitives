@@ -1,0 +1,19 @@
+{
+  "record_id": "CIR-02-109-85-RECONCILIATION-001",
+  "source_issue": "CentralInfraCore/cic-primitives issue #143 (pinned references recorded in the evidence dossier)",
+  "reported_total": 109,
+  "itemized_categories": {
+    "category_1": 47,
+    "category_2": 27,
+    "category_3": 10,
+    "category_4": 1
+  },
+  "auditable_itemized_subtotal": 85,
+  "unresolved_difference": 24,
+  "original_pre_fix_checker_output": "UNAVAILABLE",
+  "later_fix_report": "PR #146 reports fixing all 109 findings; this is a historical report, not recovery of the original checker output",
+  "post_fix_zero_finding_execution": "reported, not verified as a checker execution in retained CI evidence",
+  "interpretation": "109 is a reported total; 85 is the auditable itemized subtotal. The 24 are not reconstructed or imputed. These counts establish neither a semantic-corpus denominator nor a mapping result.",
+  "reproduction": "The pinned issue/PR and evidence note can be inspected; missing pre-fix raw output prevents item-level reproduction.",
+  "status": "bounded historical documentation; not independently replayed"
+}

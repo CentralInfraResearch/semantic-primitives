@@ -1,6 +1,6 @@
 # Kompozicionális szemantikai primitívek heterogén infrastruktúramodellekhez
 
-**Munkakézirat v0.9 · 2026-12-14**  
+**Munkakézirat v0.11 · 2026-12-14**  
 **Kutatási állítás:** CIR-02-C001, proposed  
 **Megerősítő eredmény:** nincs  
 **Review-státusz:** draft; szakmai lektorálás még nem történt
@@ -21,7 +21,7 @@ A kutatási kérdés:
 
 A kérdés csak akkor falszifikálható, ha a reprezentálhatóságot és a megőrzést a CIC-leképezéstől függetlenül megállapított forrásszemantika alapján értékeljük. A fagyasztott leképezési szabály szerint a primitívbővítést igénylő, kihagyott vagy eltérő következményre leképezett különbség az állítás ellen szólhat. Ezzel szemben egy érvényes séma vagy egy kézzel kiválasztott példa sikeres leképezése nem bizonyít széles körű lefedettséget.
 
-A CIR-02-C001 állításrekord továbbra is proposed, evidencia- és review-hivatkozás nélkül. A repository-integritás validátora a rekord szerkezetét és konzisztenciáját ellenőrzi; a kutatási állítás igazságát nem.
+A CIR-02-C001 állításrekord továbbra is proposed, és a CIR-02-E001 kontextuális történeti evidenciára hivatkozik; review-hivatkozása nincs. A repository-integritás validátora a rekord szerkezetét és konzisztenciáját ellenőrzi; a kutatási állítás igazságát nem.
 
 ## 2. Kapcsolódó munkák
 
@@ -92,7 +92,7 @@ A kezdeti forráskeret és a második audit ezért a vizsgálat bemenetei, nem m
 
 ## Történeti evidencia integrálása
 
-A történeti tartományi ágak és registry-változtatások egymást követő modellezési döntéseket, elvetett szolgáltatóspecifikus absztrakciókat, verzió- és útvonaljavításokat, valamint validátori vakfoltokat dokumentálnak. A valós registryn futtatott grammar-ellenőrzés öt fájlban 109 eltérést jelzett; a későbbi javításokat és lefedettségi módosításokat a meglévő korpuszon tesztelték. Egy külön mapping-applier tesztkészlet kiválasztott fixture-ökön 14 beültetett hibát észlelt. Ezek a vizsgálatok a tesztelt nyelvtant és leképezési eszközöket jellemzik. Nem bizonyítják a tartományi szemantika megőrzését: a 109 jelzés nem 109 független szemantikai egység, a 14 beültetett hiba pedig kiválasztott mutációs halmaz. Továbbra is szükséges a CIC-leképezéstől független, rögzített nevező és a leképezések adjudikációja.
+A történeti tartományi ágak és registry-változtatások egymást követő modellezési döntéseket, elvetett szolgáltatóspecifikus absztrakciókat, verzió- és útvonaljavításokat, valamint validátori vakfoltokat dokumentálnak. A #143 issue öt fájlban 109 grammar-findingot közöl, de a négy tételes kategória összege csak 85 (47 + 27 + 10 + 1). A hivatkozott, javítás előtti nyers checker-kimenet nincs megőrizve a vizsgált rekordokban, ezért a fennmaradó 24 tétel nem egyeztethető össze. A #146 PR később mind a 109 javításáról és a javítás utáni, nulla találatos futásról számol be; ez nem állítja helyre az eredeti kategóriabontást. Ezért a 109-et közölt összesített értékként, a 85-öt pedig ellenőrizhető részösszegként kezeljük, nem felcserélhető számokként. Egy külön mapping-applier tesztkészlet kiválasztott fixture-ökön 14 beültetett hibát észlelt. Ezek az eredmények egy korlátozott grammar-ellenőrzési epizódot és kiválasztott leképezési kontrollokat jellemeznek; nem igazolnak szemantikai megőrzést vagy a teljes korpuszra érvényes nevezőt. A számegyeztetés és rögzített forrásai a [kiegészítő evidenciajegyzetben](../../experiments/evidence/CIR-02-REGISTRY-109-85-RECONCILIATION-001.md) szerepelnek.
 
 A tételenkénti eredet, hatókör, kapcsolat, forrásrevízió, deduplikációs család és korlát a [történeti evidencia-dossziéban](../../artifacts/CIR-02-E001-dossier.json) található. A dosszié evidenciaindex, nem helyettesíti a rögzített upstream forrásokat. Az ebben a körben nem ellenőrzött nyers upstream SHA-256 értékek UNKNOWN státuszban maradnak.
 
@@ -117,6 +117,18 @@ A megengedett reprezentációk költségét leíró jelleggel is rögzíteni kel
 ## 8. Következtetés
 
 A CIC Primitives konkrét kompozicionális szókészletet, valamint ellenőrizhető séma-validációs és aláírtkiadási útvonalat biztosít. A feltáró audit olyan, forrásból levezetett szemantikai különbségeket azonosít, amelyeket egy jövőbeli vizsgálat tesztelhet; egyúttal megmutatja, miért nem kezelhetők a jelöltsorok nevezőként. A jelenlegi evidencia nem igazolja, hogy a modell lefedi a heterogén infrastruktúra-objektumokat vagy megőrzi forrásszemantikájukat. A CIR-02-C001 státusza proposed, megerősítő eredmény nincs. A következő érvényes empirikus lépés a forráskeret és a szemantikai leltár befejezése és független felülvizsgálata, még a korpusz rögzítése és a CIC-leképezés megkezdése előtt.
+
+## Reprodukálhatóság
+
+A történeti modell- és validációs megfigyelések a CIR-02 evidencia-dossziéban felsorolt forrásrevíziókhoz kötődnek. A jelenlegi rögzített primitívmodell nyolc atomot és öt aggregált formát tartalmaz. A történeti grammar-issue öt regiszterfájlban 109 findingot közöl, miközben négy tételes kategóriája összesen 85; a javítás előtti nyers checker-kimenet nem érhető el, a 24-es eltérés feloldatlan. A #146 PR a javítás utáni, nulla találatos futásról számol be, ez azonban nem egyezteti össze az eredeti összesítést. Egyik szám sem jelent független szemantikai kontrasztokat. A 14 beültetett leképezési hiba kilenc fixture-esethez tartozó tesztkontroll, nem függetlenül mintavett ground-truth korpusz. A tartományi repositoryk másolatai a verziótörténetet mutatják, nem független ismétlések.
+
+A második forrásleltár feltáró, egykódolós, nem vak és nem volt előre befagyasztva a leképezés előtt. Egyes nyers upstream bájtdigestek nem érhetők el, ezért UNKNOWN státuszban maradnak. A dosszié forráslinkjei és rekordazonosítói lehetővé teszik az ellenőrzést, de önmagukban nem reprodukálják a történeti fejlesztési döntéseket és nem igazolják a külső szemantikai lefedettséget. Korpuszleképezésről vagy megerősítő mérésről nem számolunk be.
+
+A géppel olvasható számegyeztetés a [CIR-02-109-85-reconciliation.json](../supplementary/CIR-02-109-85-reconciliation.json) fájlban található. A 109-et az issue-ban közölt összesítésként, a 85-öt tételesen ellenőrizhető részösszegként, a 24-et pedig az eredeti checker-kimenet hiánya miatt feloldatlanként rögzíti. A később közölt nulla-találatos ellenőrzés nem pótolja a hiányzó eredeti kimenetet.
+
+## Kiegészítő artifactok
+
+A kiegészítő csomagot a gépi olvasású `CIR-02-E001` evidencia-dossziéval és az abban hivatkozott, rögzített upstream rekordokkal együtt kell olvasni. Tartalmazza a forráskeret jelöltlistáját, az elvetett provider-specifikus irányt, a regiszter- és sémaelőzményeket, a validator vakfoltjait és javításait, valamint a beültetett fixture-kontrollokat. Minden tételnél meg kell őrizni a forrásrevíziót, a szűk történeti esettanulmány-állításhoz fűződő kapcsolatot és a deduplikációs családot. A rögzített forrásban nem található nyers upstream SHA-256 értékek UNKNOWN státuszúak; a csomag nem tekinthető befagyasztott korpusznak vagy lefedettségi adathalmaznak.
 
 ## Hivatkozások
 
