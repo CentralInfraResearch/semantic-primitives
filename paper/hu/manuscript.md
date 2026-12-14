@@ -37,6 +37,11 @@ Khebbeb, Merle és Salaün TOSCA-munkafolyamatokat alakít BPMN-né, és valós�
 
 E rendszerek nyelve, cél-szemantikája és értékelési objektuma eltér. A CIC lehetséges kérdése szűkebb: CIC-től függetlenül meghatározott szemantikai különbségeket képes-e kifejezni egy rögzített kompozíciós alapkészlet, megvalósítja-e őket a jelenlegi eszközlánc, és megőrzi-e a forrásból levezetett következményeket, milyen szerkezeti költség mellett? Ezt még nem mértük. Egy tetszőleges tartalmat elfogadó, átlátszatlan behavior mező triviálissá tenné a reprezentálhatóságot; ezért a vizsgálatnak a kompozíciós korlátokat és a szemantikai ellenőrzést is mérnie kell, nem elég a sikeres parse vagy a deklarációszám.
 
+
+### Gap-closure megállapítás: az automatizált munkafolyamat-verifikáció ismert előzmény
+
+A célzott összevetés megerősíti, hogy a TOSCA-munkafolyamatok elemzése közeli ellenpélda a tág újdonsági állításokra. Khebbeb, Merle és Salaün BPMN-re alakít TOSCA-munkafolyamatokat, majd valósághű alkalmazásokon automatikusan vizsgál funkcionális, architekturális és végrehajtásiidő-tulajdonságokat (2026, a kiadói rekordban hozzáférhető részek, [DOI 10.1002/spe.70065](https://doi.org/10.1002/spe.70065)). A Wiley rekordja az absztraktot, bibliográfiai adatokat, hivatkozásokat és az adat-hozzáférési nyilatkozatot tette elérhetővé; a teljes cikktörzset és az adatokat itt nem sikerült visszanyerni. A munka tehát kizárja „az infrastruktúra-munkafolyamatok első automatizált formális verifikációja” állítást, de nem válaszolja meg, hogy egy rögzített, kompozicionális primitívkészlet megőriz-e forrásból levezetett szemantikai különbségeket, egymástól függetlenül mintavett tartományokon át. Ez a kérdés továbbra is a független korpusztól és az explicit leképezési szabályoktól függ; a kézirat nem közöl mappingeredményt. Ezek hiányában a lehetséges hozzájárulás mérési keret, nem igazolt reprezentációs fölény. A TOSCA-vizsgálat „kérésre elérhető” adatstátusza azt is jelenti, hogy a közölt értékelés a nyilvános rekord alapján nem rekonstruálható függetlenül.
+
 ## 3. Módszer és vizsgálati terv
 
 A tervezett vizsgálat minden, forrásból levezetett szemantikai különbséghez három, egymástól független eredménydimenziót rendel:
