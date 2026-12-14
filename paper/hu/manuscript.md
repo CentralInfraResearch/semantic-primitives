@@ -1,6 +1,6 @@
 # Kompozicionális szemantikai primitívek heterogén infrastruktúramodellekhez
 
-**Munkakézirat v0.12 · 2026-12-14**  
+**Munkakézirat v0.13 · 2026-12-14**  
 **Kutatási állítás:** CIR-02-C001, proposed  
 **Megerősítő eredmény:** nincs  
 **Review-státusz:** draft; szakmai lektorálás még nem történt
@@ -40,7 +40,7 @@ E rendszerek nyelve, cél-szemantikája és értékelési objektuma eltér. A CI
 
 ### Gap-closure megállapítás: az automatizált munkafolyamat-verifikáció ismert előzmény
 
-A célzott összevetés megerősíti, hogy a TOSCA-munkafolyamatok elemzése közeli ellenpélda a tág újdonsági állításokra. Khebbeb, Merle és Salaün BPMN-re alakít TOSCA-munkafolyamatokat, majd valósághű alkalmazásokon automatikusan vizsgál funkcionális, architekturális és végrehajtásiidő-tulajdonságokat (2026, a kiadói rekordban hozzáférhető részek, [DOI 10.1002/spe.70065](https://doi.org/10.1002/spe.70065)). A Wiley rekordja az absztraktot, bibliográfiai adatokat, hivatkozásokat és az adat-hozzáférési nyilatkozatot tette elérhetővé; a teljes cikktörzset és az adatokat itt nem sikerült visszanyerni. A munka tehát kizárja „az infrastruktúra-munkafolyamatok első automatizált formális verifikációja” állítást, de nem válaszolja meg, hogy egy rögzített, kompozicionális primitívkészlet megőriz-e forrásból levezetett szemantikai különbségeket, egymástól függetlenül mintavett tartományokon át. Ez a kérdés továbbra is a független korpusztól és az explicit leképezési szabályoktól függ; a kézirat nem közöl mappingeredményt. Ezek hiányában a lehetséges hozzájárulás mérési keret, nem igazolt reprezentációs fölény. A TOSCA-vizsgálat „kérésre elérhető” adatstátusza azt is jelenti, hogy a közölt értékelés a nyilvános rekord alapján nem rekonstruálható függetlenül.
+A célzott összevetés megerősíti, hogy a TOSCA-munkafolyamatok elemzése közeli ellenpélda a tág újdonsági állításokra. Khebbeb, Merle és Salaün BPMN-re alakít TOSCA-munkafolyamatokat, majd valósághű alkalmazásokon automatikusan vizsgál funkcionális, architekturális és végrehajtásiidő-tulajdonságokat (2026; az összevetés a kiadói absztraktra és bibliográfiai rekordra támaszkodik, a teljes szöveg nem volt hozzáférhető, [DOI 10.1002/spe.70065](https://doi.org/10.1002/spe.70065)). A Wiley rekordja az absztraktot, bibliográfiai adatokat, hivatkozásokat és az adat-hozzáférési nyilatkozatot tette elérhetővé; a teljes cikktörzset és az adatokat itt nem sikerült visszanyerni. A munka tehát kizárja „az infrastruktúra-munkafolyamatok első automatizált formális verifikációja” állítást, de nem válaszolja meg, hogy egy rögzített, kompozicionális primitívkészlet megőriz-e forrásból levezetett szemantikai különbségeket, egymástól függetlenül mintavett tartományokon át. Ez a kérdés továbbra is a független korpusztól és az explicit leképezési szabályoktól függ; a kézirat nem közöl mappingeredményt. Ezek hiányában a lehetséges hozzájárulás mérési keret, nem igazolt reprezentációs fölény. A TOSCA-vizsgálat „kérésre elérhető” adatstátusza azt is jelenti, hogy a közölt értékelés a nyilvános rekord alapján nem rekonstruálható függetlenül.
 
 ## 3. Módszer és vizsgálati terv
 
