@@ -1,0 +1,123 @@
+{
+  "schema": "cir-historical-evidence-dossier/1",
+  "as_of": "2026-12-14",
+  "topic": "CIR-02",
+  "claim_id": "CIR-02-C001",
+  "claim_relation": "partial",
+  "claim_scope": "The claim remains proposed. Relations below are item-specific; this aggregate relation does not promote or settle the claim.",
+  "evidence_family": "C2-domain-model-history",
+  "original_purpose": "Historical domain modeling, registry grammar/coverage validation, mapping and provider-correspondence development.",
+  "scope": "Pinned branches/releases across primitives, YANG, compute, network, storage, Kubernetes and schema registry; selected PR history, not every PR diff.",
+  "measurement_unit": "modeling decision, schema entry, fixture, finding, seeded mapping defect",
+  "metrics": {
+    "real_registry_grammar_findings": 109,
+    "files_with_findings": 5,
+    "seeded_mapping_defects": 14,
+    "prior_source_audit_candidates": 7,
+    "new_candidates": 5
+  },
+  "sources": [
+    {
+      "id": "C2-PRIMITIVES",
+      "repository": "CentralInfraCore/cic-primitives",
+      "commit": "411ce8070445b8ed16c7e62dfd216d5e2ebf13ad",
+      "path": "main and pinned release history",
+      "url": "https://github.com/CentralInfraCore/cic-primitives/tree/411ce8070445b8ed16c7e62dfd216d5e2ebf13ad",
+      "family": "C2-domain-model-history",
+      "role": "core primitive model and earlier design choices",
+      "raw_sha256": "UNKNOWN:not rehashed in this integration pass",
+      "relation": "partial"
+    },
+    {
+      "id": "C2-YANG",
+      "repository": "CentralInfraCore/cic-yang",
+      "commit": "dc52b40bfc60acc06c56af46f0c61cbb6686b643",
+      "path": "yang/main historical branch",
+      "url": "https://github.com/CentralInfraCore/cic-yang/tree/dc52b40bfc60acc06c56af46f0c61cbb6686b643",
+      "family": "C2-domain-model-history",
+      "role": "YANG building blocks, conformance rules and branch/release discrepancy",
+      "raw_sha256": "UNKNOWN:not rehashed in this integration pass",
+      "relation": "partial"
+    },
+    {
+      "id": "C2-COMPUTE",
+      "repository": "CentralInfraCore/cic-compute",
+      "commit": "3b6854bdf47246a156190b9186895c7687a59bdc",
+      "path": "compute/releases/v0.2.1",
+      "url": "https://github.com/CentralInfraCore/cic-compute/tree/3b6854bdf47246a156190b9186895c7687a59bdc",
+      "family": "C2-domain-model-history",
+      "role": "domain composition and adapter history",
+      "raw_sha256": "UNKNOWN:not rehashed in this integration pass",
+      "relation": "partial"
+    },
+    {
+      "id": "C2-NETWORK",
+      "repository": "CentralInfraCore/cic-network",
+      "commit": "6e689dceef98842b7d0f15ba825b54814aeba7f1",
+      "path": "network/main",
+      "url": "https://github.com/CentralInfraCore/cic-network/tree/6e689dceef98842b7d0f15ba825b54814aeba7f1",
+      "family": "C2-domain-model-history",
+      "role": "network resource model and version/path correction history",
+      "raw_sha256": "UNKNOWN:not rehashed in this integration pass",
+      "relation": "partial"
+    },
+    {
+      "id": "C2-STORAGE",
+      "repository": "CentralInfraCore/cic-storage",
+      "commit": "e97c311dcf89efb8f5274d47ae18d8a9ce6b56b5",
+      "path": "storage/main and closed provider-specific proposal",
+      "url": "https://github.com/CentralInfraCore/cic-storage/tree/e97c311dcf89efb8f5274d47ae18d8a9ce6b56b5",
+      "family": "C2-domain-model-history",
+      "role": "block-volume model and rejected StorageBucket-specific approach",
+      "raw_sha256": "UNKNOWN:not rehashed in this integration pass",
+      "relation": "partial"
+    },
+    {
+      "id": "C2-KUBERNETES",
+      "repository": "CentralInfraCore/cic-kubernetes",
+      "commit": "c34d9560484fe181acb9265ec2723f3c70f8f8a4",
+      "path": "kubernetes/main",
+      "url": "https://github.com/CentralInfraCore/cic-kubernetes/tree/c34d9560484fe181acb9265ec2723f3c70f8f8a4",
+      "family": "C2-domain-model-history",
+      "role": "cluster/node schema, Talos mapping and workload exclusions",
+      "raw_sha256": "UNKNOWN:not rehashed in this integration pass",
+      "relation": "partial"
+    },
+    {
+      "id": "C2-REGISTRY",
+      "repository": "CentralInfraCore/cic-schema-registry",
+      "commit": "bc8759637ca89f15dd69f60ce1a236ea6ea9bfe2",
+      "path": "registry main; PR #76/#118/#120/#144/#146/#148/#155/#164 history",
+      "url": "https://github.com/CentralInfraCore/cic-schema-registry/tree/bc8759637ca89f15dd69f60ce1a236ea6ea9bfe2",
+      "family": "C2-registry-validation",
+      "role": "real-corpus grammar/coverage findings, seeded mapping controls and reviewer corrections",
+      "raw_sha256": "UNKNOWN:individual CI artifacts not rehashed in this pass",
+      "relation": "contradictory"
+    }
+  ],
+  "deduplication": {
+    "family": "C2-domain-model-history",
+    "rule": "Multiple files, CI logs, artifact manifests, retries, or repeat runs from the same source family are not counted as independent studies. The listed source rows retain their distinct roles but may share one underlying run/population."
+  },
+  "trust_assumptions": [
+    "The source revisions and selected PR refs are immutable GitHub references",
+    "The source audit is not an independent blind semantic oracle",
+    "Grammar and mapping fixtures test defined structures, not all domain consequences"
+  ],
+  "counterevidence_and_negative_results": [
+    "109 findings are grammar/structure diagnostics, not 109 independent semantic failures",
+    "14 seeded defects measure test sensitivity on selected mutations, not model coverage",
+    "No frozen mapping-independent denominator or semantic adjudication corpus",
+    "Some historical CI runs at branch pins were not located"
+  ],
+  "known_limitations": [
+    "109 findings are grammar/structure diagnostics, not 109 independent semantic failures",
+    "14 seeded defects measure test sensitivity on selected mutations, not model coverage",
+    "No frozen mapping-independent denominator or semantic adjudication corpus",
+    "Some historical CI runs at branch pins were not located"
+  ],
+  "raw_primary_artifact_digests": "UNKNOWN unless a full SHA-256 value is explicitly recorded per source; source Git commits and immutable URLs pin the referenced revision but are not substitutes for raw-file SHA-256.",
+  "interpretation": "The available history supports design-history and bounded implementation-capability claims. Do not infer semantic preservation or broad representational adequacy from schema acceptance.",
+  "minimum_future_protocol": "Before mapping, freeze an external-source frame and independently enumerate semantic contrasts. Adjudicate and deduplicate units blind to CIC mapping; then measure representability, implementation, preservation and composition cost as separate outcomes. No denominator or mapping began in this integration phase.",
+  "executed_in_this_package": false
+}
