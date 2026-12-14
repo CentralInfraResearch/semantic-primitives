@@ -37,6 +37,11 @@ Khebbeb, Merle, and Salaün transform TOSCA workflows to BPMN and automatically 
 
 These systems differ in language, target semantics, and evaluation object. The candidate CIC question is narrower: on a corpus whose semantic distinctions are defined independently of CIC, can a fixed compositional vocabulary represent them, can the existing toolchain realize them, and does the representation preserve their source-defined consequences at what structural cost? This remains unmeasured. An opaque, unrestricted behavior field could make representability vacuous; the relevant comparison must therefore include compositional constraints and semantic checks, not just successful parsing or declaration counts.
 
+
+### Gap-closure finding: automated workflow verification is established prior art
+
+The targeted comparison confirms that TOSCA workflow analysis is a close counterexample to broad novelty language. Khebbeb, Merle, and Salaün translate TOSCA workflows to BPMN and automatically analyze functional, architectural, and execution-time properties on realistic applications (2026, §§/sections as exposed in the publisher record, [DOI 10.1002/spe.70065](https://doi.org/10.1002/spe.70065)). The Wiley record exposed the abstract, citation, references, and a data-availability statement; the complete article body and its data were not retrieved here. The work therefore rules out “first automated formal verification of infrastructure workflows,” but it does not answer whether a fixed compositional primitive set preserves a source-defined semantic distinction across independently sampled domains. That remaining question still depends on the independent corpus and explicit mapping rules; no mapping result is reported in this manuscript. Until those exist, the candidate contribution is a proposed measurement framework, not demonstrated representational superiority. The TOSCA study's data-on-request status also means its reported evaluation cannot be independently reconstructed from the public record alone.
+
 ## 3. Method and study design
 
 The intended study has three independent outcome dimensions for each source-grounded semantic distinction:
