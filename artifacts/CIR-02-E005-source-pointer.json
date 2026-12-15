@@ -1,0 +1,22 @@
+{
+  "schema": "cir-evidence-pointer/1",
+  "evidence_id": "CIR-02-E005",
+  "topic": "CIR-02",
+  "evidence_family": "C2-reconciliation-record",
+  "measurement_unit": "One versioned reconciliation note; 109 reported total, 85 itemized subtotal, 24 unresolved",
+  "source": {
+    "repository": "CentralInfraResearch/semantic-primitives",
+    "commit": "142fbc3117abe37c87aaafcefa2c5cacb5338c46",
+    "path": "experiments/evidence/CIR-02-REGISTRY-109-85-RECONCILIATION-001.md",
+    "url": "https://github.com/CentralInfraResearch/semantic-primitives/blob/142fbc3117abe37c87aaafcefa2c5cacb5338c46/experiments/evidence/CIR-02-REGISTRY-109-85-RECONCILIATION-001.md",
+    "code_under_test_revision": null,
+    "run_id": null,
+    "artifact_id": null
+  },
+  "source_artifact_sha256": "50d79cbdf4e736f0729e4e384040b0776f8ee9b8595d7930f1b376ef6777214b",
+  "source_git_blob_sha": "2990b95d97d233ce18054b7d2e8de43a6087676f",
+  "source_license_status": "Research-authored reconciliation note with upstream report sources; no raw registry file is copied; third-party-data derivative rights remain LICENSE-REVIEW-REQUIRED",
+  "raw_bytes_in_this_repository": false,
+  "redistribution": "Pointer to research-authored reconciliation; original checker output remains UNKNOWN",
+  "integrity_note": "SHA-256 covers the pinned research note bytes; git blob is the source repository blob identifier."
+}

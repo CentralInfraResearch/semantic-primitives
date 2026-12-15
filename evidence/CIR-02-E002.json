@@ -3,7 +3,7 @@
   "id": "CIR-02-E002",
   "kind": "source",
   "path": "artifacts/CIR-02-E002-source-pointer.json",
-  "sha256": "f8ff3f3703270494d44ca567faba814691f9674e8abec712e363d361a9bbc621",
+  "sha256": "1ba054f5c283a47fa9186a089e02582bba4d7c6c968f922e48802c1a105083c5",
   "source_commit": "142fbc3117abe37c87aaafcefa2c5cacb5338c46",
   "source_repository": "CentralInfraResearch/semantic-primitives"
 }

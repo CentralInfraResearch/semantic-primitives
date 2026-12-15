@@ -1,6 +1,7 @@
 {
   "evidence_refs": [
-    "CIR-02-E002"
+    "CIR-02-E002",
+    "CIR-02-E005"
   ],
   "falsification_criteria": "A recovered primary diagnostic output or the pinned dossier disagrees with the reported total/category reconciliation; absent such output, the claim must remain explicitly report-level.",
   "id": "CIR-02-C002",
