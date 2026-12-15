@@ -1,0 +1,10 @@
+# CIR-02 proposed subclaims – evidence and human-review criteria
+
+All entries below are **proposed**. This document records review criteria; it is not a completed human review, approval, or promotion. Original C001 is unchanged.
+
+| Claim | Unit and population | Pinned source / method | Observed result | Scope and validity | Falsification | Counterevidence / limits | Reproducibility and license | Human-review readiness |
+|---|---|---|---|---|---|---|---|---|
+|CIR-02-C002|Reported structural finding; five files in one historical report.|Research dossier at topic HEAD `142fbc…`; points to registry `bc8759…`; no primary output file recovered.|109 reported; 85 categorized; 24 UNKNOWN.|Only what the extant report says; not a semantic-failure count or denominator.|A recovered pinned raw output contradicts the totals or categories.|Raw diagnostic file/digest absent; no independent census.|Not reproducible from primary output; dossier source available. Upstream content CC BY-NC-SA 4.0; only pointer metadata included.|CONDITIONAL — can review as report-level only; primary-measurement claim blocked.|
+|CIR-02-C003|Seeded fixture defect variant.|Registry PR #164 commit `ac567a…`; correspondence file and fixture paths.|Nine fixture cases in source; PR body reports 14 seeded applier/file defects that each caused a test failure. No per-seed machine log recovered.|One provider correspondence fixture.|Pinned source lacks nine cases, or pinned PR body does not report the 14 seeds and test failures.|Does not establish mapping coverage, generalization, or test sensitivity beyond fixture.|Fixture file SHA-256 and Git blob pinned; PR-body source remains a live link with raw-response digest UNKNOWN. Upstream CC BY-NC-SA 4.0; no fixture copied.|CONDITIONAL — fixture count can be reviewed from source; the 14-seed result is only PR-reported and requires primary per-seed evidence for a measured-control claim.|
+
+No `review_refs` are added to the claim records. A future status change requires a real human review against the criteria above and the applicable repository policy.

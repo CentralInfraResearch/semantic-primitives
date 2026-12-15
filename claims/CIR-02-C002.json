@@ -1,0 +1,10 @@
+{
+  "evidence_refs": [
+    "CIR-02-E002"
+  ],
+  "falsification_criteria": "A recovered primary diagnostic output or the pinned dossier disagrees with the reported total/category reconciliation; absent such output, the claim must remain explicitly report-level.",
+  "id": "CIR-02-C002",
+  "review_refs": [],
+  "statement": "The historical CIR-02 dossier reports 109 grammar/structure findings across five files, but only 85 are categorized; the remaining 24 and the underlying raw diagnostic output are unresolved. This is a report-level observation, not a fully reconstructed measurement.",
+  "status": "proposed"
+}

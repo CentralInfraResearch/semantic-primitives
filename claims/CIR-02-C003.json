@@ -1,0 +1,11 @@
+{
+  "evidence_refs": [
+    "CIR-02-E003",
+    "CIR-02-E004"
+  ],
+  "falsification_criteria": "The exact pinned PR source does not contain the nine fixture cases, or the exact PR body does not report 14 seeded defects that each caused a test failure; absent per-seed logs, this remains report-level.",
+  "id": "CIR-02-C003",
+  "review_refs": [],
+  "statement": "The pinned registry PR #164 body reports nine fixture cases and 14 seeded defects of the correspondence applier/file, with each seed making a test fail. No machine-readable per-seed mutation log was recovered, so this remains a PR-reported control result, not an independently reconstructed mutation measurement.",
+  "status": "proposed"
+}

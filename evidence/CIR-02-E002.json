@@ -1,0 +1,9 @@
+{
+  "description": "Version-pinned source pointer; this repository contains metadata only. Upstream raw SHA-256: b2df516633902fb077025692e17fd9c3595382d1fceeca95be7417c7f4f04fb0. License: Dossier authored in research repository; its underlying registry-derived data traces to CC BY-NC-SA 4.0, so derivative-data license review remains required; raw diagnostic output missing.",
+  "id": "CIR-02-E002",
+  "kind": "source",
+  "path": "artifacts/CIR-02-E002-source-pointer.json",
+  "sha256": "f8ff3f3703270494d44ca567faba814691f9674e8abec712e363d361a9bbc621",
+  "source_commit": "142fbc3117abe37c87aaafcefa2c5cacb5338c46",
+  "source_repository": "CentralInfraResearch/semantic-primitives"
+}
