@@ -1,0 +1,9 @@
+{
+  "description": "Version-pinned nine-case correspondence fixture pointer; raw bytes are not copied. Upstream Git blob SHA: 55d5dc187123cc2157439ccf81182ce40ccf8764. License: CC BY-NC-SA 4.0 at the pinned source revision.",
+  "id": "CIR-02-E003",
+  "kind": "source",
+  "path": "artifacts/CIR-02-E003-source-pointer.json",
+  "sha256": "0291883adf08727b4ebe0b75fa8a4e81b50531d0368b25f7e69c8983af6d1b25",
+  "source_commit": "ac567aefb24970888aca3d7f350297ce2a78b687",
+  "source_repository": "CentralInfraCore/cic-schema-registry"
+}

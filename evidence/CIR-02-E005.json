@@ -1,0 +1,9 @@
+{
+  "id": "CIR-02-E005",
+  "kind": "source",
+  "path": "artifacts/CIR-02-E005-source-pointer.json",
+  "sha256": "3839cae61480acbc2c5a74388dd4cf6af51cdb137873b1855becf24b4175d929",
+  "source_repository": "CentralInfraResearch/semantic-primitives",
+  "source_commit": "142fbc3117abe37c87aaafcefa2c5cacb5338c46",
+  "description": "Version-pinned research reconciliation note; source reports 109, itemized categories sum to 85, 24 remain UNKNOWN; original checker output unavailable."
+}

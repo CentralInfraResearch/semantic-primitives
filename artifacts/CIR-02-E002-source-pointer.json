@@ -1,0 +1,23 @@
+{
+  "evidence_family": "C2-registry-validation",
+  "evidence_id": "CIR-02-E002",
+  "integrity_note": "The evidence record SHA-256 covers this pointer JSON. source_artifact_sha256, when known, covers the separately identified upstream source bytes.",
+  "measurement_unit": "Reported structural findings in one historical dossier",
+  "raw_bytes_in_this_repository": false,
+  "redistribution": "Research dossier pointer only; the raw diagnostic output remains UNKNOWN and is not copied",
+  "schema": "cir-evidence-pointer/1",
+  "source": {
+    "artifact_id": null,
+    "code_under_test_revision": null,
+    "commit": "142fbc3117abe37c87aaafcefa2c5cacb5338c46",
+    "path": "artifacts/CIR-02-E001-dossier.json",
+    "repository": "CentralInfraResearch/semantic-primitives",
+    "run_id": null,
+    "url": "https://github.com/CentralInfraResearch/semantic-primitives/blob/142fbc3117abe37c87aaafcefa2c5cacb5338c46/artifacts/CIR-02-E001-dossier.json"
+  },
+  "source_artifact_note": "The 109 total and 85 subtotal are source-reported/reconciled in the pinned research dossier; the primary checker output is unavailable. Related upstream report: https://github.com/CentralInfraCore/cic-schema-registry/issues/143 (unversioned; not a first-party artifact).",
+  "source_artifact_sha256": "b2df516633902fb077025692e17fd9c3595382d1fceeca95be7417c7f4f04fb0",
+  "source_git_blob_sha": null,
+  "source_license_status": "Dossier authored in research repository; its underlying registry-derived data traces to CC BY-NC-SA 4.0, so derivative-data license review remains required; raw diagnostic output missing",
+  "topic": "CIR-02"
+}
