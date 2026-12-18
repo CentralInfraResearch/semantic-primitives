@@ -1,0 +1,9 @@
+{
+  "description": "Version-pinned source pointer; this repository contains metadata only. Upstream raw SHA-256: UNKNOWN. License: CC BY-NC-SA 4.0 at the pinned source revision; PR text is a report, no separate license grant inferred.",
+  "id": "CIR-02-E004",
+  "kind": "source",
+  "path": "artifacts/CIR-02-E004-source-pointer.json",
+  "sha256": "078bd976f5371c9c7dbdb4acb5214d9255e055b80a8e57bac351dfea91135798",
+  "source_commit": "ac567aefb24970888aca3d7f350297ce2a78b687",
+  "source_repository": "CentralInfraCore/cic-schema-registry"
+}
